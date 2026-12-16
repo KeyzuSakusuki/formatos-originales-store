@@ -1,6 +1,6 @@
 {
   "store": "Formatos Originales Store",
-  "versionCatalogo": 2,
+  "versionCatalogo": 3,
   "apps": [
     {
       "id": "lp",
@@ -61,16 +61,6 @@
       "color": "#db2777",
       "descripcion": "Traduce texto y voz, con OCR y dictado.",
       "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/traductor-nerea.apk"
-    },
-    {
-      "id": "nerea-flotante",
-      "nombre": "Nerea Flotante",
-      "version": "2.0",
-      "categoria": "Utilidades",
-      "icono": "💜",
-      "color": "#9333ea",
-      "descripcion": "Nerea chibi flotante sobre tus apps.",
-      "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/nerea-flotante.apk"
     },
     {
       "id": "vanguard-calc",
