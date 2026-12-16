@@ -1,6 +1,6 @@
 {
   "store": "Formatos Originales Store",
-  "versionCatalogo": 4,
+  "versionCatalogo": 6,
   "apps": [
     {
       "id": "lp",
@@ -89,8 +89,20 @@
       "categoria": "Torneo",
       "icono": "🏆",
       "color": "#ca8a04",
-      "descripcion": "Organiza torneos: registro, rondas suizas, posiciones e historial de la Liga.",
-      "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/torneo-yugioh.apk"
+      "descripcion": "Organiza torneos: registro, rondas suizas, posiciones e historial de la Liga. 🔒 Requiere permiso de Keyzu para bajarla.",
+      "descarga": null,
+      "bloqueada": true,
+      "permiso": true
+    },
+    {
+      "id": "minis-pet-yugi",
+      "nombre": "Las Minis Pet Yugi",
+      "version": "3.0",
+      "categoria": "Juegos",
+      "icono": "🧺",
+      "color": "#ec4899",
+      "descripcion": "30 chibis femeninas de Yu-Gi-Oh! para escoger tu mini pet y aplicarla en tu pantalla.",
+      "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/mini-laundry.apk"
     }
   ]
 }
