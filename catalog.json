@@ -1,6 +1,6 @@
 {
   "store": "Formatos Originales Store",
-  "versionCatalogo": 1,
+  "versionCatalogo": 2,
   "apps": [
     {
       "id": "lp",
@@ -30,7 +30,7 @@
       "icono": "💰",
       "color": "#d97706",
       "descripcion": "Precios de cartas de 10 TCG por impresión y rareza, México en pesos vs fuera, favoritos e historial.",
-      "descarga": null
+      "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/busca-precios-tcg.apk"
     },
     {
       "id": "escudo",
@@ -40,7 +40,7 @@
       "icono": "🛡️",
       "color": "#059669",
       "descripcion": "Protege tu cel: analiza enlaces y mensajes de estafa, apps y permisos peligrosos, SMS y llamadas.",
-      "descarga": null
+      "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/escudo-keyzu.apk"
     },
     {
       "id": "volumen",
@@ -50,17 +50,7 @@
       "icono": "🔊",
       "color": "#7c3aed",
       "descripcion": "Control de volumen claro y sencillo para tu celular.",
-      "descarga": null
-    },
-    {
-      "id": "laundry",
-      "nombre": "Mini Laundry",
-      "version": "1.0",
-      "categoria": "Utilidades",
-      "icono": "🧺",
-      "color": "#0891b2",
-      "descripcion": "Ayuda para organizar la lavandería.",
-      "descarga": null
+      "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/sonido.apk"
     },
     {
       "id": "traductor",
@@ -70,7 +60,7 @@
       "icono": "🌐",
       "color": "#db2777",
       "descripcion": "Traduce texto y voz, con OCR y dictado.",
-      "descarga": null
+      "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/traductor-nerea.apk"
     },
     {
       "id": "nerea-flotante",
@@ -80,7 +70,7 @@
       "icono": "💜",
       "color": "#9333ea",
       "descripcion": "Nerea chibi flotante sobre tus apps.",
-      "descarga": null
+      "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/nerea-flotante.apk"
     },
     {
       "id": "vanguard-calc",
@@ -90,7 +80,7 @@
       "icono": "🧮",
       "color": "#0f766e",
       "descripcion": "Energy Generator, escudos, dado/moneda y registro de duelos de Vanguard.",
-      "descarga": null
+      "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/vanguard.apk"
     },
     {
       "id": "campo-vanguard",
@@ -100,7 +90,7 @@
       "icono": "🎴",
       "color": "#b45309",
       "descripcion": "Campo de Vanguard para practicar ataques, triggers y críticos.",
-      "descarga": null
+      "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/vanguard-campo.apk"
     },
     {
       "id": "torneo",
@@ -110,7 +100,7 @@
       "icono": "🏆",
       "color": "#ca8a04",
       "descripcion": "Organiza torneos: registro, rondas suizas, posiciones e historial de la Liga.",
-      "descarga": null
+      "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/torneo-yugioh.apk"
     },
     {
       "id": "modo-juez",
@@ -120,7 +110,7 @@
       "icono": "⚖️",
       "color": "#475569",
       "descripcion": "Rulings y buscador de cartas en español para resolver dudas de torneo.",
-      "descarga": null
+      "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/modo-juez.apk"
     }
   ]
 }
