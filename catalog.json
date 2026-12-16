@@ -1,6 +1,6 @@
 {
   "store": "Formatos Originales Store",
-  "versionCatalogo": 7,
+  "versionCatalogo": 8,
   "apps": [
     {
       "id": "lp",
@@ -97,7 +97,7 @@
     {
       "id": "minis-pet-yugi",
       "nombre": "Las Minis Pet Yugi",
-      "version": "3.1",
+      "version": "3.0",
       "categoria": "Juegos",
       "icono": "🧺",
       "color": "#ec4899",
