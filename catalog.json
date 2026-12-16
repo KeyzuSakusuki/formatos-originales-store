@@ -1,6 +1,6 @@
 {
   "store": "Formatos Originales Store",
-  "versionCatalogo": 3,
+  "versionCatalogo": 4,
   "apps": [
     {
       "id": "lp",
@@ -91,16 +91,6 @@
       "color": "#ca8a04",
       "descripcion": "Organiza torneos: registro, rondas suizas, posiciones e historial de la Liga.",
       "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/torneo-yugioh.apk"
-    },
-    {
-      "id": "modo-juez",
-      "nombre": "Modo Juez Yu-Gi-Oh!",
-      "version": "1.6",
-      "categoria": "Torneo",
-      "icono": "⚖️",
-      "color": "#475569",
-      "descripcion": "Rulings y buscador de cartas en español para resolver dudas de torneo.",
-      "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/modo-juez.apk"
     }
   ]
 }
