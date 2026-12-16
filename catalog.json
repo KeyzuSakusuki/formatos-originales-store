@@ -1,0 +1,126 @@
+{
+  "store": "Formatos Originales Store",
+  "versionCatalogo": 1,
+  "apps": [
+    {
+      "id": "lp",
+      "nombre": "Calculadora de Yu-Gi-Oh! LP",
+      "version": "2.7",
+      "categoria": "Juegos",
+      "icono": "❤️",
+      "color": "#dc2626",
+      "descripcion": "Puntos de vida, cronómetro, dado/moneda, avatares desbloqueables Duel Monsters y GX, ban list y buscador de cartas.",
+      "descarga": "https://muse.ai/files/1378833795320437/1476015914707815/650vlbaak5rh9i706o4rv0ua/puntos-de-vida.apk"
+    },
+    {
+      "id": "vanguard-pro",
+      "nombre": "CF-Vanguard Pro",
+      "version": "0.67",
+      "categoria": "Juegos",
+      "icono": "⚔️",
+      "color": "#2563eb",
+      "descripcion": "Juego Cardfight!! Vanguard vs CPU, crear decks, campo tipo Dear Days y ejemplo guiado para principiantes.",
+      "descarga": "https://muse.ai/files/1378833795320437/29339003522448977/r44ptbjj1koqln9pp0rtitre/vanguard-juego.apk"
+    },
+    {
+      "id": "busca-precios",
+      "nombre": "Busca precios Tcg",
+      "version": "1.7",
+      "categoria": "Utilidades",
+      "icono": "💰",
+      "color": "#d97706",
+      "descripcion": "Precios de cartas de 10 TCG por impresión y rareza, México en pesos vs fuera, favoritos e historial.",
+      "descarga": null
+    },
+    {
+      "id": "escudo",
+      "nombre": "Escudo Keyzu",
+      "version": "1.0",
+      "categoria": "Utilidades",
+      "icono": "🛡️",
+      "color": "#059669",
+      "descripcion": "Protege tu cel: analiza enlaces y mensajes de estafa, apps y permisos peligrosos, SMS y llamadas.",
+      "descarga": null
+    },
+    {
+      "id": "volumen",
+      "nombre": "Volumen Claro",
+      "version": "1.1",
+      "categoria": "Utilidades",
+      "icono": "🔊",
+      "color": "#7c3aed",
+      "descripcion": "Control de volumen claro y sencillo para tu celular.",
+      "descarga": null
+    },
+    {
+      "id": "laundry",
+      "nombre": "Mini Laundry",
+      "version": "1.0",
+      "categoria": "Utilidades",
+      "icono": "🧺",
+      "color": "#0891b2",
+      "descripcion": "Ayuda para organizar la lavandería.",
+      "descarga": null
+    },
+    {
+      "id": "traductor",
+      "nombre": "Traductor de Nerea",
+      "version": "1.4",
+      "categoria": "Utilidades",
+      "icono": "🌐",
+      "color": "#db2777",
+      "descripcion": "Traduce texto y voz, con OCR y dictado.",
+      "descarga": null
+    },
+    {
+      "id": "nerea-flotante",
+      "nombre": "Nerea Flotante",
+      "version": "2.0",
+      "categoria": "Utilidades",
+      "icono": "💜",
+      "color": "#9333ea",
+      "descripcion": "Nerea chibi flotante sobre tus apps.",
+      "descarga": null
+    },
+    {
+      "id": "vanguard-calc",
+      "nombre": "Calculadora de Vanguard",
+      "version": "2.4",
+      "categoria": "Juegos",
+      "icono": "🧮",
+      "color": "#0f766e",
+      "descripcion": "Energy Generator, escudos, dado/moneda y registro de duelos de Vanguard.",
+      "descarga": null
+    },
+    {
+      "id": "campo-vanguard",
+      "nombre": "Campo Vanguard Prototipo",
+      "version": "1.3",
+      "categoria": "Juegos",
+      "icono": "🎴",
+      "color": "#b45309",
+      "descripcion": "Campo de Vanguard para practicar ataques, triggers y críticos.",
+      "descarga": null
+    },
+    {
+      "id": "torneo",
+      "nombre": "Torneo Yu-Gi-Oh!",
+      "version": "3.2",
+      "categoria": "Torneo",
+      "icono": "🏆",
+      "color": "#ca8a04",
+      "descripcion": "Organiza torneos: registro, rondas suizas, posiciones e historial de la Liga.",
+      "descarga": null
+    },
+    {
+      "id": "modo-juez",
+      "nombre": "Modo Juez Yu-Gi-Oh!",
+      "version": "1.6",
+      "categoria": "Torneo",
+      "icono": "⚖️",
+      "color": "#475569",
+      "descripcion": "Rulings y buscador de cartas en español para resolver dudas de torneo.",
+      "descarga": null
+    }
+  ]
+}
