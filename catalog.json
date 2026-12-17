@@ -1,6 +1,6 @@
 {
   "store": "Formatos Originales Store",
-  "versionCatalogo": 23,
+  "versionCatalogo": 24,
   "apps": [
     {
       "id": "formatos-store",
@@ -95,21 +95,21 @@
     {
       "id": "liga-jugadores",
       "nombre": "Formatos Originales",
-      "version": "0.11",
+      "version": "0.12",
       "categoria": "Torneo",
       "icono": "⚔️",
       "color": "#0ea5e9",
-      "descripcion": "Para jugadores: pareos y posiciones en vivo, mis duelos, avisos de ronda, decks guardados con precio de referencia y mandar tu deck como imagen con las cartas por WhatsApp.",
+      "descripcion": "Para jugadores: pareos y posiciones en vivo, plan B con QR escaneable con la cámara si no cargan solos, mis duelos, registro de torneos, avisos de ronda, decks guardados con precio de referencia y mandar tu deck como imagen con las cartas por WhatsApp.",
       "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/liga-jugadores.apk"
     },
     {
       "id": "torneo",
       "nombre": "Torneo Yu-Gi-Oh!",
-      "version": "3.4",
+      "version": "3.5",
       "categoria": "Torneo",
       "icono": "🏆",
       "color": "#ca8a04",
-      "descripcion": "Organiza torneos: registro, rondas suizas, posiciones e historial de la Liga. 🔒 Requiere permiso de Keyzu para bajarla.",
+      "descripcion": "Organiza torneos: registro, rondas suizas, posiciones, historial de la Liga y QR de pareos para que los jugadores escaneen. 🔒 Requiere permiso de Keyzu para bajarla.",
       "descarga": null,
       "bloqueada": true,
       "permiso": true
@@ -117,11 +117,11 @@
     {
       "id": "duelo-total",
       "nombre": "Duelo del Milenio Total",
-      "version": "1.9",
+      "version": "1.10",
       "categoria": "Torneo",
       "icono": "👁️",
       "color": "#6d28d9",
-      "descripcion": "Torneo, Modo Juez y Calculadora LP en una sola app, con desbloqueables Duel Monsters y GX. 🔒 Solo con la clave de Keyzu.",
+      "descripcion": "Torneo, Modo Juez y Calculadora LP en una sola app, con QR de pareos para que los jugadores escaneen y desbloqueables Duel Monsters y GX. 🔒 Solo con la clave de Keyzu.",
       "descarga": null,
       "bloqueada": true,
       "clave": true
