@@ -1,11 +1,11 @@
 {
   "store": "Formatos Originales Store",
-  "versionCatalogo": 10,
+  "versionCatalogo": 11,
   "apps": [
     {
       "id": "formatos-store",
       "nombre": "Formatos Originales Store",
-      "version": "3.2",
+      "version": "3.3",
       "categoria": "Utilidades",
       "icono": "🛍️",
       "color": "#2563eb",
@@ -15,7 +15,7 @@
     {
       "id": "lp",
       "nombre": "Calculadora de Yu-Gi-Oh! LP",
-      "version": "2.7",
+      "version": "2.8",
       "categoria": "Juegos",
       "icono": "❤️",
       "color": "#dc2626",
@@ -103,6 +103,18 @@
       "descarga": null,
       "bloqueada": true,
       "permiso": true
+    },
+    {
+      "id": "duelo-total",
+      "nombre": "Duelo del Milenio Total",
+      "version": "1.7",
+      "categoria": "Torneo",
+      "icono": "👁️",
+      "color": "#6d28d9",
+      "descripcion": "Torneo, Modo Juez y Calculadora LP en una sola app, con desbloqueables Duel Monsters y GX. 🔒 Solo con la clave de Keyzu.",
+      "descarga": null,
+      "bloqueada": true,
+      "clave": true
     },
     {
       "id": "minis-pet-yugi",
