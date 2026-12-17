@@ -1,6 +1,6 @@
 {
   "store": "Formatos Originales Store",
-  "versionCatalogo": 18,
+  "versionCatalogo": 19,
   "apps": [
     {
       "id": "formatos-store",
@@ -95,11 +95,11 @@
     {
       "id": "liga-jugadores",
       "nombre": "Formatos Originales",
-      "version": "0.6",
+      "version": "0.7",
       "categoria": "Torneo",
       "icono": "⚔️",
       "color": "#0ea5e9",
-      "descripcion": "Para jugadores: registro con apodo, nombre real y correo, pareos con tu mesa y rival, tu deck en lista con cartitas, botón Reacomodar por tipo de carta y calculadora LP en una sola app.",
+      "descripcion": "Para jugadores: registro con apodo, nombre real y correo, pareos con tu mesa y rival, posiciones, mis duelos, avisos de ronda, decks guardados para modificar y mandar tu lista, y precio de referencia de tu deck en pesos.",
       "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/liga-jugadores.apk"
     },
     {
