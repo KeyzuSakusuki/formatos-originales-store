@@ -2,19 +2,19 @@
   "torneo": "Torneo Avanzado",
   "formato": "Avanzado",
   "ronda": 2,
-  "actualizado": "2026-12-17 06:33",
+  "actualizado": "2026-12-17 06:35",
   "mesas": [
     {
       "mesa": 1,
       "a": "Mcfly",
       "b": "Naru",
-      "resultado": ""
+      "resultado": "Ganó Naru"
     },
     {
       "mesa": 2,
       "a": "Ivan",
       "b": "Jarras",
-      "resultado": ""
+      "resultado": "Ganó Jarras"
     },
     {
       "mesa": 3,
@@ -31,11 +31,15 @@
   ],
   "posiciones": [
     {
-      "nombre": "Ivan",
-      "puntos": 3
+      "nombre": "Jarras",
+      "puntos": 6
     },
     {
-      "nombre": "Jarras",
+      "nombre": "Naru",
+      "puntos": 6
+    },
+    {
+      "nombre": "Ivan",
       "puntos": 3
     },
     {
@@ -43,19 +47,15 @@
       "puntos": 3
     },
     {
-      "nombre": "Naru",
-      "puntos": 3
-    },
-    {
-      "nombre": "Bárcenas",
-      "puntos": 0
-    },
-    {
       "nombre": "Diaz",
       "puntos": 0
     },
     {
       "nombre": "Mickey",
+      "puntos": 0
+    },
+    {
+      "nombre": "Bárcenas",
       "puntos": 0
     }
   ]
