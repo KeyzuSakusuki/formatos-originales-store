@@ -3,7 +3,7 @@
   "formato": "Avanzado",
   "estado": "en_curso",
   "ronda": 1,
-  "actualizado": "2026-12-17 11:37",
+  "actualizado": "2026-12-17 11:49",
   "mesas": [
     {
       "mesa": 1,
@@ -13,20 +13,20 @@
     },
     {
       "mesa": 2,
-      "a": "Mickey",
-      "b": "Jarras",
+      "a": "Mcfly",
+      "b": "Naru",
       "resultado": ""
     },
     {
       "mesa": 3,
       "a": "Diaz",
-      "b": "Bárcenas",
+      "b": "Jarras",
       "resultado": ""
     },
     {
       "mesa": 4,
-      "a": "Mcfly",
-      "b": "Naru",
+      "a": "Bárcenas",
+      "b": "Mickey",
       "resultado": ""
     }
   ],
