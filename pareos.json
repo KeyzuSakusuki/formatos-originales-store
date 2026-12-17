@@ -1,31 +1,32 @@
 {
   "torneo": "Torneo Avanzado",
   "formato": "Avanzado",
+  "estado": "en_curso",
   "ronda": 1,
-  "actualizado": "2026-12-17 11:12",
+  "actualizado": "2026-12-17 11:29",
   "mesas": [
     {
       "mesa": 1,
-      "a": "Yugibot",
-      "b": "Naru",
+      "a": "Mickey",
+      "b": "Diaz",
       "resultado": ""
     },
     {
       "mesa": 2,
-      "a": "Mcfly",
-      "b": "Ivan",
+      "a": "Jarras",
+      "b": "Naru",
       "resultado": ""
     },
     {
       "mesa": 3,
-      "a": "Bárcenas",
-      "b": "Mickey",
+      "a": "Yugibot",
+      "b": "Ivan",
       "resultado": ""
     },
     {
       "mesa": 4,
-      "a": "Jarras",
-      "b": "Diaz",
+      "a": "Bárcenas",
+      "b": "Mcfly",
       "resultado": ""
     }
   ],
