@@ -1,6 +1,6 @@
 {
   "store": "Formatos Originales Store",
-  "versionCatalogo": 22,
+  "versionCatalogo": 23,
   "apps": [
     {
       "id": "formatos-store",
@@ -95,7 +95,7 @@
     {
       "id": "liga-jugadores",
       "nombre": "Formatos Originales",
-      "version": "0.10",
+      "version": "0.11",
       "categoria": "Torneo",
       "icono": "⚔️",
       "color": "#0ea5e9",
@@ -105,7 +105,7 @@
     {
       "id": "torneo",
       "nombre": "Torneo Yu-Gi-Oh!",
-      "version": "3.3",
+      "version": "3.4",
       "categoria": "Torneo",
       "icono": "🏆",
       "color": "#ca8a04",
@@ -117,7 +117,7 @@
     {
       "id": "duelo-total",
       "nombre": "Duelo del Milenio Total",
-      "version": "1.8",
+      "version": "1.9",
       "categoria": "Torneo",
       "icono": "👁️",
       "color": "#6d28d9",
