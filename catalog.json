@@ -1,6 +1,6 @@
 {
   "store": "Formatos Originales Store",
-  "versionCatalogo": 11,
+  "versionCatalogo": 12,
   "apps": [
     {
       "id": "formatos-store",
@@ -93,9 +93,19 @@
       "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/vanguard-campo.apk"
     },
     {
+      "id": "liga-jugadores",
+      "nombre": "Liga Formatos Originales",
+      "version": "0.1",
+      "categoria": "Torneo",
+      "icono": "⚔️",
+      "color": "#0ea5e9",
+      "descripcion": "Para jugadores de la Liga: registro, pareos con tu mesa y rival, tu deck en lista con cartitas y calculadora LP en una sola app.",
+      "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/liga-jugadores.apk"
+    },
+    {
       "id": "torneo",
       "nombre": "Torneo Yu-Gi-Oh!",
-      "version": "3.2",
+      "version": "3.3",
       "categoria": "Torneo",
       "icono": "🏆",
       "color": "#ca8a04",
@@ -107,7 +117,7 @@
     {
       "id": "duelo-total",
       "nombre": "Duelo del Milenio Total",
-      "version": "1.7",
+      "version": "1.8",
       "categoria": "Torneo",
       "icono": "👁️",
       "color": "#6d28d9",
