@@ -3,30 +3,30 @@
   "formato": "Avanzado",
   "estado": "en_curso",
   "ronda": 1,
-  "actualizado": "2026-12-17 11:50",
+  "actualizado": "2026-12-17 12:10",
   "mesas": [
     {
       "mesa": 1,
-      "a": "Ivan",
-      "b": "Yugibot",
-      "resultado": ""
-    },
-    {
-      "mesa": 2,
-      "a": "Mcfly",
-      "b": "Naru",
-      "resultado": ""
-    },
-    {
-      "mesa": 3,
-      "a": "Diaz",
+      "a": "Bárcenas",
       "b": "Jarras",
       "resultado": ""
     },
     {
+      "mesa": 2,
+      "a": "Mickey",
+      "b": "Diaz",
+      "resultado": ""
+    },
+    {
+      "mesa": 3,
+      "a": "Naru",
+      "b": "Ivan",
+      "resultado": ""
+    },
+    {
       "mesa": 4,
-      "a": "Bárcenas",
-      "b": "Mickey",
+      "a": "Keyzu",
+      "b": "Mcfly",
       "resultado": ""
     }
   ],
@@ -45,6 +45,10 @@
     },
     {
       "nombre": "Jarras",
+      "puntos": 0
+    },
+    {
+      "nombre": "Keyzu",
       "puntos": 0
     },
     {
