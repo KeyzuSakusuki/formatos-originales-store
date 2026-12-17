@@ -1,11 +1,11 @@
 {
   "store": "Formatos Originales Store",
-  "versionCatalogo": 15,
+  "versionCatalogo": 16,
   "apps": [
     {
       "id": "formatos-store",
       "nombre": "Formatos Originales Store",
-      "version": "3.3",
+      "version": "3.4",
       "categoria": "Utilidades",
       "icono": "🛍️",
       "color": "#2563eb",
