@@ -1,6 +1,6 @@
 {
   "store": "Formatos Originales Store",
-  "versionCatalogo": 31,
+  "versionCatalogo": 32,
   "apps": [
     {
       "id": "formatos-store",
@@ -105,7 +105,7 @@
     {
       "id": "torneo",
       "nombre": "Torneo Yu-Gi-Oh!",
-      "version": "3.8",
+      "version": "3.9",
       "categoria": "Torneo",
       "icono": "🏆",
       "color": "#ca8a04",
@@ -117,7 +117,7 @@
     {
       "id": "duelo-total",
       "nombre": "Duelo del Milenio Total",
-      "version": "1.13",
+      "version": "1.14",
       "categoria": "Torneo",
       "icono": "👁️",
       "color": "#6d28d9",
