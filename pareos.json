@@ -1,63 +1,87 @@
 {
   "torneo": "Torneo Avanzado",
   "formato": "Avanzado",
-  "estado": "en_curso",
-  "ronda": 1,
-  "actualizado": "2026-12-17 11:29",
+  "estado": "finalizado",
+  "ganador": "Bárcenas",
+  "ronda": 2,
+  "rondas": 2,
+  "actualizado": "2026-12-17 11:30",
+  "fecha": "2026-12-17T17:30:18.002Z",
   "mesas": [
     {
       "mesa": 1,
       "a": "Mickey",
-      "b": "Diaz",
-      "resultado": ""
+      "b": "Yugibot",
+      "resultado": "Ganó Yugibot"
     },
     {
       "mesa": 2,
-      "a": "Jarras",
-      "b": "Naru",
-      "resultado": ""
+      "a": "Bárcenas",
+      "b": "Jarras",
+      "resultado": "Ganó Bárcenas"
     },
     {
       "mesa": 3,
-      "a": "Yugibot",
-      "b": "Ivan",
-      "resultado": ""
+      "a": "Mcfly",
+      "b": "Diaz",
+      "resultado": "Ganó Diaz"
     },
     {
       "mesa": 4,
-      "a": "Bárcenas",
-      "b": "Mcfly",
-      "resultado": ""
+      "a": "Ivan",
+      "b": "Naru",
+      "resultado": "Ganó Ivan"
     }
   ],
   "posiciones": [
     {
+      "lugar": 1,
       "nombre": "Bárcenas",
-      "puntos": 0
+      "puntos": 6,
+      "victorias": 2,
+      "derrotas": 0
     },
     {
-      "nombre": "Diaz",
-      "puntos": 0
-    },
-    {
-      "nombre": "Ivan",
-      "puntos": 0
-    },
-    {
-      "nombre": "Jarras",
-      "puntos": 0
-    },
-    {
-      "nombre": "Mcfly",
-      "puntos": 0
-    },
-    {
+      "lugar": 2,
       "nombre": "Mickey",
-      "puntos": 0
+      "puntos": 3,
+      "victorias": 1,
+      "derrotas": 1
     },
     {
+      "lugar": 3,
+      "nombre": "Ivan",
+      "puntos": 3,
+      "victorias": 1,
+      "derrotas": 1
+    },
+    {
+      "lugar": 4,
+      "nombre": "Jarras",
+      "puntos": 3,
+      "victorias": 1,
+      "derrotas": 1
+    },
+    {
+      "lugar": 5,
+      "nombre": "Diaz",
+      "puntos": 3,
+      "victorias": 1,
+      "derrotas": 1
+    },
+    {
+      "lugar": 6,
+      "nombre": "Mcfly",
+      "puntos": 0,
+      "victorias": 0,
+      "derrotas": 2
+    },
+    {
+      "lugar": 7,
       "nombre": "Naru",
-      "puntos": 0
+      "puntos": 0,
+      "victorias": 0,
+      "derrotas": 2
     }
   ]
 }
