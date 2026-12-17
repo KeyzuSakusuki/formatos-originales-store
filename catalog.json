@@ -1,7 +1,17 @@
 {
   "store": "Formatos Originales Store",
-  "versionCatalogo": 8,
+  "versionCatalogo": 9,
   "apps": [
+    {
+      "id": "formatos-store",
+      "nombre": "Formatos Originales Store",
+      "version": "3.1",
+      "categoria": "Utilidades",
+      "icono": "🛍️",
+      "color": "#2563eb",
+      "descripcion": "La propia Store: se actualiza desde aquí mismo, sin bajar el APK a mano.",
+      "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/formatos-store.apk"
+    },
     {
       "id": "lp",
       "nombre": "Calculadora de Yu-Gi-Oh! LP",
