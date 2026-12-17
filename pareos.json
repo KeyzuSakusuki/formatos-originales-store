@@ -1,87 +1,63 @@
 {
   "torneo": "Torneo Avanzado",
   "formato": "Avanzado",
-  "estado": "finalizado",
-  "ganador": "Bárcenas",
-  "ronda": 2,
-  "rondas": 2,
-  "actualizado": "2026-12-17 11:31",
-  "fecha": "2026-12-17T17:31:21.142Z",
+  "estado": "en_curso",
+  "ronda": 1,
+  "actualizado": "2026-12-17 11:37",
   "mesas": [
     {
       "mesa": 1,
-      "a": "Mickey",
+      "a": "Ivan",
       "b": "Yugibot",
-      "resultado": "Ganó Yugibot"
+      "resultado": ""
     },
     {
       "mesa": 2,
-      "a": "Bárcenas",
+      "a": "Mickey",
       "b": "Jarras",
-      "resultado": "Ganó Bárcenas"
+      "resultado": ""
     },
     {
       "mesa": 3,
-      "a": "Mcfly",
-      "b": "Diaz",
-      "resultado": "Ganó Diaz"
+      "a": "Diaz",
+      "b": "Bárcenas",
+      "resultado": ""
     },
     {
       "mesa": 4,
-      "a": "Ivan",
+      "a": "Mcfly",
       "b": "Naru",
-      "resultado": "Ganó Ivan"
+      "resultado": ""
     }
   ],
   "posiciones": [
     {
-      "lugar": 1,
       "nombre": "Bárcenas",
-      "puntos": 6,
-      "victorias": 2,
-      "derrotas": 0
+      "puntos": 0
     },
     {
-      "lugar": 2,
-      "nombre": "Mickey",
-      "puntos": 3,
-      "victorias": 1,
-      "derrotas": 1
-    },
-    {
-      "lugar": 3,
-      "nombre": "Ivan",
-      "puntos": 3,
-      "victorias": 1,
-      "derrotas": 1
-    },
-    {
-      "lugar": 4,
-      "nombre": "Jarras",
-      "puntos": 3,
-      "victorias": 1,
-      "derrotas": 1
-    },
-    {
-      "lugar": 5,
       "nombre": "Diaz",
-      "puntos": 3,
-      "victorias": 1,
-      "derrotas": 1
+      "puntos": 0
     },
     {
-      "lugar": 6,
+      "nombre": "Ivan",
+      "puntos": 0
+    },
+    {
+      "nombre": "Jarras",
+      "puntos": 0
+    },
+    {
       "nombre": "Mcfly",
-      "puntos": 0,
-      "victorias": 0,
-      "derrotas": 2
+      "puntos": 0
     },
     {
-      "lugar": 7,
+      "nombre": "Mickey",
+      "puntos": 0
+    },
+    {
       "nombre": "Naru",
-      "puntos": 0,
-      "victorias": 0,
-      "derrotas": 2
+      "puntos": 0
     }
   ]
 }
