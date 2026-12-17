@@ -1,15 +1,15 @@
 {
   "store": "Formatos Originales Store",
-  "versionCatalogo": 9,
+  "versionCatalogo": 10,
   "apps": [
     {
       "id": "formatos-store",
       "nombre": "Formatos Originales Store",
-      "version": "3.1",
+      "version": "3.2",
       "categoria": "Utilidades",
       "icono": "🛍️",
       "color": "#2563eb",
-      "descripcion": "La propia Store: se actualiza desde aquí mismo, sin bajar el APK a mano.",
+      "descripcion": "La propia Store: se actualiza desde aquí mismo y te avisa en el celular cuando ocupe actualización, sin bajar el APK a mano.",
       "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/formatos-store.apk"
     },
     {
