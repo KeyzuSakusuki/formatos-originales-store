@@ -1,11 +1,11 @@
 {
   "store": "Formatos Originales Store",
-  "versionCatalogo": 33,
+  "versionCatalogo": 34,
   "apps": [
     {
       "id": "formatos-store",
       "nombre": "Formatos Originales Store",
-      "version": "3.6",
+      "version": "3.7",
       "categoria": "Utilidades",
       "icono": "🛍️",
       "color": "#2563eb",
@@ -109,7 +109,7 @@
       "categoria": "Torneo",
       "icono": "🏆",
       "color": "#ca8a04",
-      "descripcion": "Organiza torneos: registro, rondas suizas, posiciones, historial de la Liga y QR de pareos para que los jugadores escaneen. 🔒 Para bajarla por primera vez pide permiso a Keyzu; si ya la tienes instalada, se actualiza directo.",
+      "descripcion": "Organiza torneos: registro, rondas suizas, posiciones, historial de la Liga y QR de pareos para que los jugadores escaneen. 🔒 Para bajarla por primera vez pide permiso a Keyzu o canjea una clave de descarga FO-XXXX-XXXX con «Tengo clave de descarga»; si ya la tienes instalada, se actualiza directo.",
       "descarga": null,
       "bloqueada": true,
       "permiso": true,
@@ -123,7 +123,7 @@
       "categoria": "Torneo",
       "icono": "👁️",
       "color": "#6d28d9",
-      "descripcion": "Torneo, Modo Juez y Calculadora LP en una sola app, con QR de pareos para que los jugadores escaneen y desbloqueables Duel Monsters y GX. 🔒 Solo con la clave de Keyzu.",
+      "descripcion": "Torneo, Modo Juez y Calculadora LP en una sola app, con QR de pareos para que los jugadores escaneen y desbloqueables Duel Monsters y GX. 🔒 Solo con la clave de Keyzu o una clave de descarga FO-XXXX-XXXX.",
       "descarga": null,
       "bloqueada": true,
       "clave": true
