@@ -1,1 +1,11 @@
-{"torneo":"Torneo Avanzado","formato":"Avanzado","estado":"cancelado","ronda":1,"actualizado":"2026-12-17 17:48","mesas":[],"posiciones":[]}
+{
+  "torneo": "Torneo Avanzado",
+  "formato": "Avanzado",
+  "estado": "cancelado",
+  "ronda": 0,
+  "rondas": 0,
+  "actualizado": "2026-12-17 18:14",
+  "fecha": "2026-12-18T00:14:39.238Z",
+  "mesas": [],
+  "posiciones": []
+}
