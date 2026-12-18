@@ -1,6 +1,6 @@
 {
   "store": "Formatos Originales Store",
-  "versionCatalogo": 40,
+  "versionCatalogo": 41,
   "apps": [
     {
       "id": "formatos-store",
@@ -25,11 +25,11 @@
     {
       "id": "vanguard-pro",
       "nombre": "CF-Vanguard Pro",
-      "version": "0.72",
+      "version": "0.73",
       "categoria": "Juegos",
       "icono": "⚔️",
       "color": "#2563eb",
-      "descripcion": "Juego Cardfight!! Vanguard vs CPU y online vs otra persona con código de sala, crear decks, campo tipo Dear Days, repeticiones 1.5x y decks Blitz Welstra (con Philac) y Feltyrosa. v0.72: fortalezas atacan, Terminar turno siempre responde y auditoría completa de efectos.",
+      "descripcion": "Juego tipo Dear Days: decks PC Rezael, Seraph Snow con Prisión Galactolus y rescate oficial, Varga, Blangdmire con soporte soul, Levidras con Infinity Eyes, Krysrain, Youthberk, Blitz Welstra con Philac y Feltyrosa. Auditoría completa de efectos v0.73: ACT de Lifle/Krysrain/Levidras, ataque desde fila trasera de Magnolia, sin efectos inventados. Online por sala con código.",
       "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/vanguard-juego.apk"
     },
     {
@@ -85,11 +85,11 @@
     {
       "id": "campo-vanguard",
       "nombre": "Campo Vanguard Prototipo",
-      "version": "1.3",
+      "version": "0.73",
       "categoria": "Juegos",
       "icono": "🎴",
       "color": "#b45309",
-      "descripcion": "Campo de Vanguard para practicar ataques, triggers y críticos.",
+      "descripcion": "Juego tipo Dear Days: decks PC Rezael, Seraph Snow con Prisión Galactolus y rescate oficial, Varga, Blangdmire con soporte soul, Levidras con Infinity Eyes, Krysrain, Youthberk, Blitz Welstra con Philac y Feltyrosa. Auditoría completa de efectos v0.73: ACT de Lifle/Krysrain/Levidras, ataque desde fila trasera de Magnolia, sin efectos inventados. Online por sala con código.",
       "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/vanguard-campo.apk"
     },
     {
