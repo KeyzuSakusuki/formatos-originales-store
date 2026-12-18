@@ -1,6 +1,6 @@
 {
   "store": "Formatos Originales Store",
-  "versionCatalogo": 41,
+  "versionCatalogo": 42,
   "apps": [
     {
       "id": "formatos-store",
@@ -137,6 +137,16 @@
       "color": "#ec4899",
       "descripcion": "30 chibis femeninas de Yu-Gi-Oh! para escoger tu mini pet y aplicarla en tu pantalla.",
       "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/mini-laundry.apk"
+    },
+    {
+      "id": "video-wallpaper",
+      "nombre": "Fondo Vivo Ahorrador",
+      "version": "1.1",
+      "categoria": "Utilidades",
+      "icono": "🎬",
+      "color": "#059669",
+      "descripcion": "Cualquier video como fondo animado cuidando la batería: solo se mueve cuando se ve con pantalla encendida, se detiene al abrir otra app o apagar pantalla, y en modo Ahorro se pausa dejando imagen fija.",
+      "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/video-wallpaper.apk"
     }
   ]
 }
