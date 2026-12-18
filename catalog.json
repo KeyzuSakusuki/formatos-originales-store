@@ -1,6 +1,6 @@
 {
   "store": "Formatos Originales Store",
-  "versionCatalogo": 43,
+  "versionCatalogo": 44,
   "apps": [
     {
       "id": "formatos-store",
@@ -141,7 +141,7 @@
     {
       "id": "video-wallpaper",
       "nombre": "Fondo Vivo Ahorrador",
-      "version": "1.1",
+      "version": "1.2",
       "categoria": "Utilidades",
       "icono": "🎬",
       "color": "#059669",
