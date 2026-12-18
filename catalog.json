@@ -1,6 +1,6 @@
 {
   "store": "Formatos Originales Store",
-  "versionCatalogo": 45,
+  "versionCatalogo": 46,
   "apps": [
     {
       "id": "formatos-store",
@@ -25,11 +25,11 @@
     {
       "id": "vanguard-pro",
       "nombre": "CF-Vanguard Pro",
-      "version": "0.73",
+      "version": "0.74",
       "categoria": "Juegos",
       "icono": "⚔️",
       "color": "#2563eb",
-      "descripcion": "Juego tipo Dear Days: decks PC Rezael, Seraph Snow con Prisión Galactolus y rescate oficial, Varga, Blangdmire con soporte soul, Levidras con Infinity Eyes, Krysrain, Youthberk, Blitz Welstra con Philac y Feltyrosa. Auditoría completa de efectos v0.73: ACT de Lifle/Krysrain/Levidras, ataque desde fila trasera de Magnolia, sin efectos inventados. Online por sala con código.",
+      "descripcion": "Juego tipo Dear Days: decks PC Rezael, Seraph Snow con Prisión Galactolus y rescate oficial, Varga, Blangdmire con soporte soul, Levidras con Infinity Eyes, Krysrain, Youthberk, Blitz Welstra con Philac y Feltyrosa. v0.74: Destined Timepiece única grado 1, conteos de order zone/regress/Distorted Bane coherentes, AUTO de Distorted Bane anunciado al ponerse por Liael y AUTO de inicio de batalla de medidores sin silencio ni bloqueo entre copias. Auditoría completa de efectos v0.73: ACT de Lifle/Krysrain/Levidras, ataque desde fila trasera de Magnolia, sin efectos inventados. Online por sala con código.",
       "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/vanguard-juego.apk"
     },
     {
