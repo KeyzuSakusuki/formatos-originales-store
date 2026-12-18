@@ -1,11 +1,11 @@
 {
   "store": "Formatos Originales Store",
-  "versionCatalogo": 44,
+  "versionCatalogo": 45,
   "apps": [
     {
       "id": "formatos-store",
       "nombre": "Formatos Originales Store",
-      "version": "3.8",
+      "version": "3.9",
       "categoria": "Utilidades",
       "icono": "🛍️",
       "color": "#2563eb",
@@ -147,6 +147,16 @@
       "color": "#059669",
       "descripcion": "Cualquier video como fondo animado cuidando la batería: solo se mueve cuando se ve con pantalla encendida, se detiene al abrir otra app o apagar pantalla, y en modo Ahorro se pausa dejando imagen fija.",
       "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/video-wallpaper.apk"
+    },
+    {
+      "id": "agenda-dental",
+      "nombre": "Agenda Dental Compartida",
+      "version": "1.0",
+      "categoria": "Utilidades",
+      "icono": "🦷",
+      "color": "#0ea5e9",
+      "descripcion": "Agenda compartida para consultorio dental con código de consultorio: una persona agenda una cita y la otra ve el horario ocupado al abrir la app. Vistas día, semana y mes, buscar paciente y aviso si dos citas se cruzan.",
+      "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/agenda-dental.apk"
     }
   ]
 }
