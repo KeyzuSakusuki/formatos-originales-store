@@ -1,6 +1,6 @@
 {
   "store": "Formatos Originales Store",
-  "versionCatalogo": 39,
+  "versionCatalogo": 40,
   "apps": [
     {
       "id": "formatos-store",
@@ -25,11 +25,11 @@
     {
       "id": "vanguard-pro",
       "nombre": "CF-Vanguard Pro",
-      "version": "0.71",
+      "version": "0.72",
       "categoria": "Juegos",
       "icono": "⚔️",
       "color": "#2563eb",
-      "descripcion": "Juego Cardfight!! Vanguard vs CPU y online vs otra persona con código de sala, crear decks, campo tipo Dear Days, repeticiones 1.5x y decks Blitz Welstra (con Philac) y Feltyrosa.",
+      "descripcion": "Juego Cardfight!! Vanguard vs CPU y online vs otra persona con código de sala, crear decks, campo tipo Dear Days, repeticiones 1.5x y decks Blitz Welstra (con Philac) y Feltyrosa. v0.72: fortalezas atacan, Terminar turno siempre responde y auditoría completa de efectos.",
       "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/vanguard-juego.apk"
     },
     {
