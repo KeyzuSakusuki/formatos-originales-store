@@ -1,11 +1,11 @@
 {
   "store": "Formatos Originales Store",
-  "versionCatalogo": 46,
+  "versionCatalogo": 47,
   "apps": [
     {
       "id": "formatos-store",
       "nombre": "Formatos Originales Store",
-      "version": "3.9",
+      "version": "3.10",
       "categoria": "Utilidades",
       "icono": "🛍️",
       "color": "#2563eb",
@@ -155,8 +155,12 @@
       "categoria": "Utilidades",
       "icono": "🦷",
       "color": "#0ea5e9",
-      "descripcion": "Agenda compartida para consultorio dental con código de consultorio: una persona agenda una cita y la otra ve el horario ocupado al abrir la app. Vistas día, semana y mes, buscar paciente y aviso si dos citas se cruzan.",
-      "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/agenda-dental.apk"
+      "descripcion": "Agenda compartida para consultorio dental con código de consultorio: una persona agenda una cita y la otra ve el horario ocupado al abrir la app. Vistas día, semana y mes, buscar paciente y aviso si dos citas se cruzan. 🔒 Para bajarla por primera vez pide permiso a Keyzu o canjea una clave de descarga FO-XXXX-XXXX con «Tengo clave de descarga»; si ya la tienes instalada, se actualiza directo.",
+      "descarga": null,
+      "bloqueada": true,
+      "permiso": true,
+      "actualizableSinPermiso": true,
+      "descargaActualizacion": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/agenda-dental.apk"
     }
   ]
 }
