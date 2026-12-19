@@ -3,13 +3,13 @@
   "formato": "Avanzado",
   "estado": "en_curso",
   "ronda": 2,
-  "actualizado": "2026-12-19 17:45",
+  "actualizado": "2026-12-19 17:48",
   "mesas": [
     {
       "mesa": 1,
       "a": "Gerardo",
       "b": "Bárcenas",
-      "resultado": ""
+      "resultado": "Ganó Bárcenas"
     },
     {
       "mesa": 2,
@@ -32,12 +32,12 @@
   ],
   "posiciones": [
     {
-      "nombre": "Yasaf",
+      "nombre": "Bárcenas",
       "puntos": 6
     },
     {
-      "nombre": "Bárcenas",
-      "puntos": 3
+      "nombre": "Yasaf",
+      "puntos": 6
     },
     {
       "nombre": "Gerardo",
@@ -48,11 +48,11 @@
       "puntos": 3
     },
     {
-      "nombre": "Jarras",
+      "nombre": "Santiago",
       "puntos": 0
     },
     {
-      "nombre": "Santiago",
+      "nombre": "Jarras",
       "puntos": 0
     },
     {
