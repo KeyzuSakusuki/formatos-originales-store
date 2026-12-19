@@ -1,6 +1,6 @@
 {
  "store": "Formatos Originales Store",
- "versionCatalogo": 52,
+ "versionCatalogo": 53,
  "apps": [
   {
    "id": "formatos-store",
@@ -35,11 +35,11 @@
   {
    "id": "busca-precios",
    "nombre": "Busca precios Tcg",
-   "version": "1.7",
+   "version": "1.8",
    "categoria": "Utilidades",
    "icono": "💰",
    "color": "#d97706",
-   "descripcion": "Precios de cartas de 10 TCG por impresión y rareza, México en pesos vs fuera, favoritos e historial.",
+   "descripcion": "Precios de cartas de 10 TCG por impresión y rareza, México en pesos vs fuera, favoritos e historial. Toca una carta y se abre su detalle: fecha de salida, condición y estado del mercado (tendencia y promedios cuando la fuente los trae; lo que no confirma se marca no disponible, sin inventar).",
    "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/busca-precios-tcg.apk"
   },
   {
