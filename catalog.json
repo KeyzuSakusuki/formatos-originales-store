@@ -1,6 +1,6 @@
 {
  "store": "Formatos Originales Store",
- "versionCatalogo": 53,
+ "versionCatalogo": 54,
  "apps": [
   {
    "id": "formatos-store",
@@ -95,11 +95,11 @@
   {
    "id": "liga-jugadores",
    "nombre": "Formatos Originales",
-   "version": "0.19",
+   "version": "0.20",
    "categoria": "Torneo",
    "icono": "⚔️",
    "color": "#0ea5e9",
-   "descripcion": "Para jugadores: pareos y posiciones en vivo, plan B con QR escaneable con la cámara si no cargan solos, mis duelos y registro de torneos con botón para borrarlos, avisos de ronda, decks guardados con precio de referencia y mandar tu deck como imagen con las cartas por WhatsApp. Ahora con buscador de cartas en español/inglés: toca una carta y sale su efecto en español, con favoritas y agregar a tu deck.",
+   "descripcion": "Para jugadores: pareos y posiciones en vivo, plan B con QR escaneable con la cámara si no cargan solos, mis duelos y registro de torneos con botón para borrarlos, avisos de ronda, decks guardados con precio de referencia y mandar tu deck como imagen con las cartas por WhatsApp. Buscador de cartas en español/inglés con efecto en español, favoritas, rareza e impresiones. v0.20: Limpiar pareos quita el aviso de torneo cancelado y no se reinserta aunque se republice; un cancelado viejo ya no tapa ni cancela el torneo activo.",
    "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/liga-jugadores.apk"
   },
   {
