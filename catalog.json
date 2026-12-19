@@ -1,6 +1,6 @@
 {
   "store": "Formatos Originales Store",
-  "versionCatalogo": 49,
+  "versionCatalogo": 50,
   "apps": [
     {
       "id": "formatos-store",
@@ -141,11 +141,11 @@
     {
       "id": "video-wallpaper",
       "nombre": "Fondo Vivo Ahorrador",
-      "version": "1.2",
+      "version": "1.3",
       "categoria": "Utilidades",
       "icono": "🎬",
       "color": "#059669",
-      "descripcion": "Cualquier video como fondo animado cuidando la batería: solo se mueve cuando se ve con pantalla encendida, se detiene al abrir otra app o apagar pantalla, y en modo Ahorro se pausa dejando imagen fija.",
+      "descripcion": "Cualquier video como fondo animado cuidando la batería: solo se mueve cuando se ve con pantalla encendida, se detiene al abrir otra app o apagar pantalla, y en modo Ahorro se pausa dejando imagen fija. v1.3 corrige la vista previa estática en Huawei: el video ya se mueve en el selector.",
       "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/video-wallpaper.apk"
     },
     {
