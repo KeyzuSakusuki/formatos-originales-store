@@ -3,7 +3,7 @@
   "formato": "Avanzado",
   "estado": "en_curso",
   "ronda": 2,
-  "actualizado": "2026-12-19 17:44",
+  "actualizado": "2026-12-19 17:45",
   "mesas": [
     {
       "mesa": 1,
@@ -21,7 +21,7 @@
       "mesa": 3,
       "a": "Jarras",
       "b": "Yugibot",
-      "resultado": ""
+      "resultado": "Ganó Yugibot"
     },
     {
       "mesa": 4,
