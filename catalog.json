@@ -1,6 +1,6 @@
 {
   "store": "Formatos Originales Store",
-  "versionCatalogo": 48,
+  "versionCatalogo": 49,
   "apps": [
     {
       "id": "formatos-store",
@@ -95,7 +95,7 @@
     {
       "id": "liga-jugadores",
       "nombre": "Formatos Originales",
-      "version": "0.18",
+      "version": "0.19",
       "categoria": "Torneo",
       "icono": "⚔️",
       "color": "#0ea5e9",
