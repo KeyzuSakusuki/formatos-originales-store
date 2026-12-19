@@ -2,35 +2,39 @@
   "torneo": "Torneo Avanzado",
   "formato": "Avanzado",
   "estado": "en_curso",
-  "ronda": 1,
-  "actualizado": "2026-12-19 17:19",
+  "ronda": 2,
+  "actualizado": "2026-12-19 17:44",
   "mesas": [
     {
       "mesa": 1,
-      "a": "Santiago",
-      "b": "Yasaf",
-      "resultado": "Ganó Yasaf"
+      "a": "Gerardo",
+      "b": "Bárcenas",
+      "resultado": ""
     },
     {
       "mesa": 2,
-      "a": "Mcfly",
+      "a": "Yasaf",
       "b": "Mickey",
-      "resultado": "Ganó Mickey"
+      "resultado": "Ganó Yasaf"
     },
     {
       "mesa": 3,
       "a": "Jarras",
-      "b": "Gerardo",
-      "resultado": "Ganó Gerardo"
+      "b": "Yugibot",
+      "resultado": ""
     },
     {
       "mesa": 4,
-      "a": "Yugibot",
-      "b": "Bárcenas",
-      "resultado": "Ganó Bárcenas"
+      "a": "Mcfly",
+      "b": "Santiago",
+      "resultado": ""
     }
   ],
   "posiciones": [
+    {
+      "nombre": "Yasaf",
+      "puntos": 6
+    },
     {
       "nombre": "Bárcenas",
       "puntos": 3
@@ -44,19 +48,15 @@
       "puntos": 3
     },
     {
-      "nombre": "Yasaf",
-      "puntos": 3
-    },
-    {
       "nombre": "Jarras",
       "puntos": 0
     },
     {
-      "nombre": "Mcfly",
+      "nombre": "Santiago",
       "puntos": 0
     },
     {
-      "nombre": "Santiago",
+      "nombre": "Mcfly",
       "puntos": 0
     }
   ]
