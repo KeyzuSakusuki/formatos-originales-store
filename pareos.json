@@ -1,53 +1,11 @@
 {
   "torneo": "Torneo Avanzado",
   "formato": "Avanzado",
-  "estado": "en_curso",
+  "estado": "cancelado",
   "ronda": 1,
-  "actualizado": "2026-12-19 16:26",
-  "mesas": [
-    {
-      "mesa": 1,
-      "a": "Mcfly",
-      "b": "Gerardo",
-      "resultado": ""
-    },
-    {
-      "mesa": 2,
-      "a": "Santiago",
-      "b": "Jarras",
-      "resultado": ""
-    },
-    {
-      "mesa": 3,
-      "a": "Bárcenas",
-      "b": "Mickey",
-      "resultado": ""
-    }
-  ],
-  "posiciones": [
-    {
-      "nombre": "Bárcenas",
-      "puntos": 0
-    },
-    {
-      "nombre": "Gerardo",
-      "puntos": 0
-    },
-    {
-      "nombre": "Jarras",
-      "puntos": 0
-    },
-    {
-      "nombre": "Mcfly",
-      "puntos": 0
-    },
-    {
-      "nombre": "Mickey",
-      "puntos": 0
-    },
-    {
-      "nombre": "Santiago",
-      "puntos": 0
-    }
-  ]
+  "rondas": 1,
+  "actualizado": "2026-12-19 16:28",
+  "fecha": "2026-12-19T22:28:22.520Z",
+  "mesas": [],
+  "posiciones": []
 }
