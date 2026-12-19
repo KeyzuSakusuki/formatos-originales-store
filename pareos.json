@@ -1,11 +1,63 @@
 {
   "torneo": "Torneo Avanzado",
   "formato": "Avanzado",
-  "estado": "cancelado",
+  "estado": "en_curso",
   "ronda": 1,
-  "rondas": 1,
-  "actualizado": "2026-12-19 16:28",
-  "fecha": "2026-12-19T22:28:22.520Z",
-  "mesas": [],
-  "posiciones": []
+  "actualizado": "2026-12-19 17:06",
+  "mesas": [
+    {
+      "mesa": 1,
+      "a": "Santiago",
+      "b": "Yasaf",
+      "resultado": ""
+    },
+    {
+      "mesa": 2,
+      "a": "Mcfly",
+      "b": "Mickey",
+      "resultado": ""
+    },
+    {
+      "mesa": 3,
+      "a": "Jarras",
+      "b": "Gerardo",
+      "resultado": ""
+    },
+    {
+      "mesa": 4,
+      "a": "Yugibot",
+      "b": "Bárcenas",
+      "resultado": "Ganó Bárcenas"
+    }
+  ],
+  "posiciones": [
+    {
+      "nombre": "Bárcenas",
+      "puntos": 3
+    },
+    {
+      "nombre": "Gerardo",
+      "puntos": 0
+    },
+    {
+      "nombre": "Jarras",
+      "puntos": 0
+    },
+    {
+      "nombre": "Mcfly",
+      "puntos": 0
+    },
+    {
+      "nombre": "Mickey",
+      "puntos": 0
+    },
+    {
+      "nombre": "Santiago",
+      "puntos": 0
+    },
+    {
+      "nombre": "Yasaf",
+      "puntos": 0
+    }
+  ]
 }
