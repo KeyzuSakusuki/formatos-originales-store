@@ -1,6 +1,6 @@
 {
   "store": "Formatos Originales Store",
-  "versionCatalogo": 47,
+  "versionCatalogo": 48,
   "apps": [
     {
       "id": "formatos-store",
@@ -95,11 +95,11 @@
     {
       "id": "liga-jugadores",
       "nombre": "Formatos Originales",
-      "version": "0.17",
+      "version": "0.18",
       "categoria": "Torneo",
       "icono": "⚔️",
       "color": "#0ea5e9",
-      "descripcion": "Para jugadores: pareos y posiciones en vivo, plan B con QR escaneable con la cámara si no cargan solos, mis duelos y registro de torneos con botón para borrarlos, avisos de ronda, decks guardados con precio de referencia y mandar tu deck como imagen con las cartas por WhatsApp.",
+      "descripcion": "Para jugadores: pareos y posiciones en vivo, plan B con QR escaneable con la cámara si no cargan solos, mis duelos y registro de torneos con botón para borrarlos, avisos de ronda, decks guardados con precio de referencia y mandar tu deck como imagen con las cartas por WhatsApp. Ahora con buscador de cartas en español/inglés: toca una carta y sale su efecto en español, con favoritas y agregar a tu deck.",
       "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/liga-jugadores.apk"
     },
     {
