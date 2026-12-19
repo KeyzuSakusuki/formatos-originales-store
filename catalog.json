@@ -1,166 +1,166 @@
 {
-  "store": "Formatos Originales Store",
-  "versionCatalogo": 51,
-  "apps": [
-    {
-      "id": "formatos-store",
-      "nombre": "Formatos Originales Store",
-      "version": "3.11",
-      "categoria": "Utilidades",
-      "icono": "🛍️",
-      "color": "#2563eb",
-      "descripcion": "La propia Store, con logo propio nuevo: se actualiza desde aquí mismo y te avisa en el celular cuando ocupe actualización, sin bajar el APK a mano.",
-      "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/formatos-store.apk"
-    },
-    {
-      "id": "lp",
-      "nombre": "Calculadora de Yu-Gi-Oh! LP",
-      "version": "2.8",
-      "categoria": "Juegos",
-      "icono": "❤️",
-      "color": "#dc2626",
-      "descripcion": "Puntos de vida, cronómetro, dado/moneda, avatares desbloqueables Duel Monsters y GX, ban list y buscador de cartas.",
-      "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/puntos-de-vida.apk"
-    },
-    {
-      "id": "vanguard-pro",
-      "nombre": "CF-Vanguard Pro",
-      "version": "0.74",
-      "categoria": "Juegos",
-      "icono": "⚔️",
-      "color": "#2563eb",
-      "descripcion": "Juego tipo Dear Days: decks PC Rezael, Seraph Snow con Prisión Galactolus y rescate oficial, Varga, Blangdmire con soporte soul, Levidras con Infinity Eyes, Krysrain, Youthberk, Blitz Welstra con Philac y Feltyrosa. v0.74: Destined Timepiece única grado 1, conteos de order zone/regress/Distorted Bane coherentes, AUTO de Distorted Bane anunciado al ponerse por Liael y AUTO de inicio de batalla de medidores sin silencio ni bloqueo entre copias. Auditoría completa de efectos v0.73: ACT de Lifle/Krysrain/Levidras, ataque desde fila trasera de Magnolia, sin efectos inventados. Online por sala con código.",
-      "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/vanguard-juego.apk"
-    },
-    {
-      "id": "busca-precios",
-      "nombre": "Busca precios Tcg",
-      "version": "1.7",
-      "categoria": "Utilidades",
-      "icono": "💰",
-      "color": "#d97706",
-      "descripcion": "Precios de cartas de 10 TCG por impresión y rareza, México en pesos vs fuera, favoritos e historial.",
-      "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/busca-precios-tcg.apk"
-    },
-    {
-      "id": "escudo",
-      "nombre": "Escudo Keyzu",
-      "version": "1.0",
-      "categoria": "Utilidades",
-      "icono": "🛡️",
-      "color": "#059669",
-      "descripcion": "Protege tu cel: analiza enlaces y mensajes de estafa, apps y permisos peligrosos, SMS y llamadas.",
-      "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/escudo-keyzu.apk"
-    },
-    {
-      "id": "volumen",
-      "nombre": "Volumen Claro",
-      "version": "1.1",
-      "categoria": "Utilidades",
-      "icono": "🔊",
-      "color": "#7c3aed",
-      "descripcion": "Control de volumen claro y sencillo para tu celular.",
-      "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/sonido.apk"
-    },
-    {
-      "id": "traductor",
-      "nombre": "Traductor de Nerea",
-      "version": "1.4",
-      "categoria": "Utilidades",
-      "icono": "🌐",
-      "color": "#db2777",
-      "descripcion": "Traduce texto y voz, con OCR y dictado.",
-      "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/traductor-nerea.apk"
-    },
-    {
-      "id": "vanguard-calc",
-      "nombre": "Calculadora de Vanguard",
-      "version": "2.4",
-      "categoria": "Juegos",
-      "icono": "🧮",
-      "color": "#0f766e",
-      "descripcion": "Energy Generator, escudos, dado/moneda y registro de duelos de Vanguard.",
-      "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/vanguard.apk"
-    },
-    {
-      "id": "campo-vanguard",
-      "nombre": "Campo Vanguard Prototipo",
-      "version": "0.73",
-      "categoria": "Juegos",
-      "icono": "🎴",
-      "color": "#b45309",
-      "descripcion": "Juego tipo Dear Days: decks PC Rezael, Seraph Snow con Prisión Galactolus y rescate oficial, Varga, Blangdmire con soporte soul, Levidras con Infinity Eyes, Krysrain, Youthberk, Blitz Welstra con Philac y Feltyrosa. Auditoría completa de efectos v0.73: ACT de Lifle/Krysrain/Levidras, ataque desde fila trasera de Magnolia, sin efectos inventados. Online por sala con código.",
-      "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/vanguard-campo.apk"
-    },
-    {
-      "id": "liga-jugadores",
-      "nombre": "Formatos Originales",
-      "version": "0.19",
-      "categoria": "Torneo",
-      "icono": "⚔️",
-      "color": "#0ea5e9",
-      "descripcion": "Para jugadores: pareos y posiciones en vivo, plan B con QR escaneable con la cámara si no cargan solos, mis duelos y registro de torneos con botón para borrarlos, avisos de ronda, decks guardados con precio de referencia y mandar tu deck como imagen con las cartas por WhatsApp. Ahora con buscador de cartas en español/inglés: toca una carta y sale su efecto en español, con favoritas y agregar a tu deck.",
-      "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/liga-jugadores.apk"
-    },
-    {
-      "id": "torneo",
-      "nombre": "Torneo Yu-Gi-Oh!",
-      "version": "3.10",
-      "categoria": "Torneo",
-      "icono": "🏆",
-      "color": "#ca8a04",
-      "descripcion": "Organiza torneos: registro, rondas suizas, posiciones, historial de la Liga y QR de pareos para que los jugadores escaneen. 🔒 Para bajarla por primera vez pide permiso a Keyzu o canjea una clave de descarga FO-XXXX-XXXX con «Tengo clave de descarga»; si ya la tienes instalada, se actualiza directo.",
-      "descarga": null,
-      "bloqueada": true,
-      "permiso": true,
-      "actualizableSinPermiso": true,
-      "descargaActualizacion": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/torneo-yugioh.apk"
-    },
-    {
-      "id": "duelo-total",
-      "nombre": "Duelo del Milenio Total",
-      "version": "1.15",
-      "categoria": "Torneo",
-      "icono": "👁️",
-      "color": "#6d28d9",
-      "descripcion": "Torneo, Modo Juez y Calculadora LP en una sola app, con QR de pareos para que los jugadores escaneen y desbloqueables Duel Monsters y GX. 🔒 Solo con la clave de Keyzu o una clave de descarga FO-XXXX-XXXX.",
-      "descarga": null,
-      "bloqueada": true,
-      "clave": true
-    },
-    {
-      "id": "minis-pet-yugi",
-      "nombre": "Las Minis Pet Yugi",
-      "version": "3.0",
-      "categoria": "Juegos",
-      "icono": "🧺",
-      "color": "#ec4899",
-      "descripcion": "30 chibis femeninas de Yu-Gi-Oh! para escoger tu mini pet y aplicarla en tu pantalla.",
-      "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/mini-laundry.apk"
-    },
-    {
-      "id": "video-wallpaper",
-      "nombre": "Fondo Vivo Ahorrador",
-      "version": "1.3",
-      "categoria": "Utilidades",
-      "icono": "🎬",
-      "color": "#059669",
-      "descripcion": "Cualquier video como fondo animado cuidando la batería: solo se mueve cuando se ve con pantalla encendida, se detiene al abrir otra app o apagar pantalla, y en modo Ahorro se pausa dejando imagen fija. v1.3 corrige la vista previa estática en Huawei: el video ya se mueve en el selector.",
-      "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/video-wallpaper.apk"
-    },
-    {
-      "id": "agenda-dental",
-      "nombre": "Agenda Dental Compartida",
-      "version": "1.0",
-      "categoria": "Utilidades",
-      "icono": "🦷",
-      "color": "#0ea5e9",
-      "descripcion": "Agenda compartida para consultorio dental con código de consultorio: una persona agenda una cita y la otra ve el horario ocupado al abrir la app. Vistas día, semana y mes, buscar paciente y aviso si dos citas se cruzan. 🔒 Para bajarla por primera vez pide permiso a Keyzu o canjea una clave de descarga FO-XXXX-XXXX con «Tengo clave de descarga»; si ya la tienes instalada, se actualiza directo.",
-      "descarga": null,
-      "bloqueada": true,
-      "permiso": true,
-      "actualizableSinPermiso": true,
-      "descargaActualizacion": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/agenda-dental.apk"
-    }
-  ]
+ "store": "Formatos Originales Store",
+ "versionCatalogo": 52,
+ "apps": [
+  {
+   "id": "formatos-store",
+   "nombre": "Formatos Originales Store",
+   "version": "3.11",
+   "categoria": "Utilidades",
+   "icono": "🛍️",
+   "color": "#2563eb",
+   "descripcion": "La propia Store, con logo propio nuevo: se actualiza desde aquí mismo y te avisa en el celular cuando ocupe actualización, sin bajar el APK a mano.",
+   "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/formatos-store.apk"
+  },
+  {
+   "id": "lp",
+   "nombre": "Calculadora de Yu-Gi-Oh! LP",
+   "version": "2.8",
+   "categoria": "Juegos",
+   "icono": "❤️",
+   "color": "#dc2626",
+   "descripcion": "Puntos de vida, cronómetro, dado/moneda, avatares desbloqueables Duel Monsters y GX, ban list y buscador de cartas.",
+   "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/puntos-de-vida.apk"
+  },
+  {
+   "id": "vanguard-pro",
+   "nombre": "CF-Vanguard Pro",
+   "version": "0.75",
+   "categoria": "Juegos",
+   "icono": "⚔️",
+   "color": "#2563eb",
+   "descripcion": "Juego tipo Dear Days: decks PC Rezael, Seraph Snow con Prisión Galactolus y rescate oficial, Varga, Blangdmire con soporte soul, Levidras con Infinity Eyes, Krysrain, Youthberk, Blitz Welstra con Philac y Feltyrosa. v0.75: AUTO de Strazer al hacer ride Uber siempre anunciado, con grado elegible según vanguard oponente, skip con motivo y sin pagar Soul-Blast si no hay Product elegible. v0.74: Destined Timepiece única grado 1, conteos de order zone/regress/Distorted Bane coherentes, AUTO de Distorted Bane anunciado al ponerse por Liael y AUTO de inicio de batalla de medidores sin silencio ni bloqueo entre copias. Auditoría completa de efectos v0.73: ACT de Lifle/Krysrain/Levidras, ataque desde fila trasera de Magnolia, sin efectos inventados. Online por sala con código.",
+   "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/vanguard-juego.apk"
+  },
+  {
+   "id": "busca-precios",
+   "nombre": "Busca precios Tcg",
+   "version": "1.7",
+   "categoria": "Utilidades",
+   "icono": "💰",
+   "color": "#d97706",
+   "descripcion": "Precios de cartas de 10 TCG por impresión y rareza, México en pesos vs fuera, favoritos e historial.",
+   "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/busca-precios-tcg.apk"
+  },
+  {
+   "id": "escudo",
+   "nombre": "Escudo Keyzu",
+   "version": "1.0",
+   "categoria": "Utilidades",
+   "icono": "🛡️",
+   "color": "#059669",
+   "descripcion": "Protege tu cel: analiza enlaces y mensajes de estafa, apps y permisos peligrosos, SMS y llamadas.",
+   "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/escudo-keyzu.apk"
+  },
+  {
+   "id": "volumen",
+   "nombre": "Volumen Claro",
+   "version": "1.1",
+   "categoria": "Utilidades",
+   "icono": "🔊",
+   "color": "#7c3aed",
+   "descripcion": "Control de volumen claro y sencillo para tu celular.",
+   "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/sonido.apk"
+  },
+  {
+   "id": "traductor",
+   "nombre": "Traductor de Nerea",
+   "version": "1.4",
+   "categoria": "Utilidades",
+   "icono": "🌐",
+   "color": "#db2777",
+   "descripcion": "Traduce texto y voz, con OCR y dictado.",
+   "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/traductor-nerea.apk"
+  },
+  {
+   "id": "vanguard-calc",
+   "nombre": "Calculadora de Vanguard",
+   "version": "2.4",
+   "categoria": "Juegos",
+   "icono": "🧮",
+   "color": "#0f766e",
+   "descripcion": "Energy Generator, escudos, dado/moneda y registro de duelos de Vanguard.",
+   "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/vanguard.apk"
+  },
+  {
+   "id": "campo-vanguard",
+   "nombre": "Campo Vanguard Prototipo",
+   "version": "0.73",
+   "categoria": "Juegos",
+   "icono": "🎴",
+   "color": "#b45309",
+   "descripcion": "Juego tipo Dear Days: decks PC Rezael, Seraph Snow con Prisión Galactolus y rescate oficial, Varga, Blangdmire con soporte soul, Levidras con Infinity Eyes, Krysrain, Youthberk, Blitz Welstra con Philac y Feltyrosa. Auditoría completa de efectos v0.73: ACT de Lifle/Krysrain/Levidras, ataque desde fila trasera de Magnolia, sin efectos inventados. Online por sala con código.",
+   "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/vanguard-campo.apk"
+  },
+  {
+   "id": "liga-jugadores",
+   "nombre": "Formatos Originales",
+   "version": "0.19",
+   "categoria": "Torneo",
+   "icono": "⚔️",
+   "color": "#0ea5e9",
+   "descripcion": "Para jugadores: pareos y posiciones en vivo, plan B con QR escaneable con la cámara si no cargan solos, mis duelos y registro de torneos con botón para borrarlos, avisos de ronda, decks guardados con precio de referencia y mandar tu deck como imagen con las cartas por WhatsApp. Ahora con buscador de cartas en español/inglés: toca una carta y sale su efecto en español, con favoritas y agregar a tu deck.",
+   "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/liga-jugadores.apk"
+  },
+  {
+   "id": "torneo",
+   "nombre": "Torneo Yu-Gi-Oh!",
+   "version": "3.10",
+   "categoria": "Torneo",
+   "icono": "🏆",
+   "color": "#ca8a04",
+   "descripcion": "Organiza torneos: registro, rondas suizas, posiciones, historial de la Liga y QR de pareos para que los jugadores escaneen. 🔒 Para bajarla por primera vez pide permiso a Keyzu o canjea una clave de descarga FO-XXXX-XXXX con «Tengo clave de descarga»; si ya la tienes instalada, se actualiza directo.",
+   "descarga": null,
+   "bloqueada": true,
+   "permiso": true,
+   "actualizableSinPermiso": true,
+   "descargaActualizacion": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/torneo-yugioh.apk"
+  },
+  {
+   "id": "duelo-total",
+   "nombre": "Duelo del Milenio Total",
+   "version": "1.15",
+   "categoria": "Torneo",
+   "icono": "👁️",
+   "color": "#6d28d9",
+   "descripcion": "Torneo, Modo Juez y Calculadora LP en una sola app, con QR de pareos para que los jugadores escaneen y desbloqueables Duel Monsters y GX. 🔒 Solo con la clave de Keyzu o una clave de descarga FO-XXXX-XXXX.",
+   "descarga": null,
+   "bloqueada": true,
+   "clave": true
+  },
+  {
+   "id": "minis-pet-yugi",
+   "nombre": "Las Minis Pet Yugi",
+   "version": "3.0",
+   "categoria": "Juegos",
+   "icono": "🧺",
+   "color": "#ec4899",
+   "descripcion": "30 chibis femeninas de Yu-Gi-Oh! para escoger tu mini pet y aplicarla en tu pantalla.",
+   "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/mini-laundry.apk"
+  },
+  {
+   "id": "video-wallpaper",
+   "nombre": "Fondo Vivo Ahorrador",
+   "version": "1.3",
+   "categoria": "Utilidades",
+   "icono": "🎬",
+   "color": "#059669",
+   "descripcion": "Cualquier video como fondo animado cuidando la batería: solo se mueve cuando se ve con pantalla encendida, se detiene al abrir otra app o apagar pantalla, y en modo Ahorro se pausa dejando imagen fija. v1.3 corrige la vista previa estática en Huawei: el video ya se mueve en el selector.",
+   "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/video-wallpaper.apk"
+  },
+  {
+   "id": "agenda-dental",
+   "nombre": "Agenda Dental Compartida",
+   "version": "1.0",
+   "categoria": "Utilidades",
+   "icono": "🦷",
+   "color": "#0ea5e9",
+   "descripcion": "Agenda compartida para consultorio dental con código de consultorio: una persona agenda una cita y la otra ve el horario ocupado al abrir la app. Vistas día, semana y mes, buscar paciente y aviso si dos citas se cruzan. 🔒 Para bajarla por primera vez pide permiso a Keyzu o canjea una clave de descarga FO-XXXX-XXXX con «Tengo clave de descarga»; si ya la tienes instalada, se actualiza directo.",
+   "descarga": null,
+   "bloqueada": true,
+   "permiso": true,
+   "actualizableSinPermiso": true,
+   "descargaActualizacion": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/agenda-dental.apk"
+  }
+ ]
 }
