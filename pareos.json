@@ -3,13 +3,13 @@
   "formato": "Avanzado",
   "estado": "en_curso",
   "ronda": 1,
-  "actualizado": "2026-12-19 17:06",
+  "actualizado": "2026-12-19 17:14",
   "mesas": [
     {
       "mesa": 1,
       "a": "Santiago",
       "b": "Yasaf",
-      "resultado": ""
+      "resultado": "Ganó Yasaf"
     },
     {
       "mesa": 2,
@@ -36,6 +36,14 @@
       "puntos": 3
     },
     {
+      "nombre": "Yasaf",
+      "puntos": 3
+    },
+    {
+      "nombre": "Santiago",
+      "puntos": 0
+    },
+    {
       "nombre": "Gerardo",
       "puntos": 0
     },
@@ -49,14 +57,6 @@
     },
     {
       "nombre": "Mickey",
-      "puntos": 0
-    },
-    {
-      "nombre": "Santiago",
-      "puntos": 0
-    },
-    {
-      "nombre": "Yasaf",
       "puntos": 0
     }
   ]
