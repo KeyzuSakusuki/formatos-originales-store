@@ -7,28 +7,28 @@
   "tiempoFin": 1797745297928,
   "tiempoCorriendo": true,
   "tiempoAgotado": false,
-  "tiempoRestanteSeg": 285,
+  "tiempoRestanteSeg": 186,
   "tiempoTotalSeg": 3000,
-  "actualizado": "2026-12-19 23:36",
-  "fechaISO": "2026-12-20T05:36:52.817Z",
+  "actualizado": "2026-12-19 23:38",
+  "fechaISO": "2026-12-20T05:38:32.037Z",
   "mesas": [
     {
       "mesa": 1,
       "a": "Yasaf",
       "b": "Jarras",
-      "resultado": ""
+      "resultado": "Ganó Jarras"
     },
     {
       "mesa": 2,
       "a": "Mcfly",
       "b": "Gerardo",
-      "resultado": ""
+      "resultado": "Doble derrota · 0 pts para ambos"
     },
     {
       "mesa": 3,
       "a": "Santiago",
       "b": "Mickey",
-      "resultado": ""
+      "resultado": "Doble derrota · 0 pts para ambos"
     },
     {
       "mesa": 4,
@@ -39,6 +39,10 @@
   ],
   "posiciones": [
     {
+      "nombre": "Jarras",
+      "puntos": 3
+    },
+    {
       "nombre": "Keyzu",
       "puntos": 3
     },
@@ -47,11 +51,11 @@
       "puntos": 0
     },
     {
-      "nombre": "Gerardo",
+      "nombre": "Yasaf",
       "puntos": 0
     },
     {
-      "nombre": "Jarras",
+      "nombre": "Gerardo",
       "puntos": 0
     },
     {
@@ -64,10 +68,6 @@
     },
     {
       "nombre": "Santiago",
-      "puntos": 0
-    },
-    {
-      "nombre": "Yasaf",
       "puntos": 0
     }
   ]
