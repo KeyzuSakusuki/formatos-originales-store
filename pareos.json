@@ -3,7 +3,7 @@
   "formato": "Avanzado",
   "estado": "en_curso",
   "ronda": 3,
-  "actualizado": "2026-12-19 18:38",
+  "actualizado": "2026-12-19 18:54",
   "mesas": [
     {
       "mesa": 1,
@@ -15,7 +15,7 @@
       "mesa": 2,
       "a": "Yugibot",
       "b": "Mickey",
-      "resultado": ""
+      "resultado": "Doble derrota · 0 pts para ambos"
     },
     {
       "mesa": 3,
