@@ -2,61 +2,65 @@
   "torneo": "Torneo Avanzado",
   "formato": "Avanzado",
   "estado": "en_curso",
-  "ronda": 3,
-  "actualizado": "2026-12-19 18:54",
+  "ronda": 1,
+  "actualizado": "2026-12-19 21:37",
   "mesas": [
     {
       "mesa": 1,
-      "a": "Bárcenas",
-      "b": "Yasaf",
-      "resultado": "Ganó Bárcenas"
+      "a": "Mickey",
+      "b": "Mcfly",
+      "resultado": ""
     },
     {
       "mesa": 2,
-      "a": "Yugibot",
-      "b": "Mickey",
-      "resultado": "Doble derrota · 0 pts para ambos"
+      "a": "Gerardo",
+      "b": "Keyzu",
+      "resultado": ""
     },
     {
       "mesa": 3,
-      "a": "Mcfly",
-      "b": "Gerardo",
-      "resultado": "Ganó Gerardo"
+      "a": "Santiago",
+      "b": "Jarras",
+      "resultado": ""
     },
     {
       "mesa": 4,
-      "a": "Jarras",
-      "b": "Santiago",
-      "resultado": "Ganó Jarras"
+      "a": "Bárcenas",
+      "b": "Yasaf",
+      "resultado": ""
     }
   ],
   "posiciones": [
     {
       "nombre": "Bárcenas",
-      "puntos": 9
+      "puntos": 0
     },
     {
       "nombre": "Gerardo",
-      "puntos": 6
-    },
-    {
-      "nombre": "Yasaf",
-      "puntos": 6
-    },
-    {
-      "nombre": "Mickey",
-      "puntos": 3
+      "puntos": 0
     },
     {
       "nombre": "Jarras",
-      "puntos": 3
+      "puntos": 0
+    },
+    {
+      "nombre": "Keyzu",
+      "puntos": 0
     },
     {
       "nombre": "Mcfly",
-      "puntos": 3
+      "puntos": 0
+    },
+    {
+      "nombre": "Mickey",
+      "puntos": 0
     },
     {
       "nombre": "Santiago",
+      "puntos": 0
+    },
+    {
+      "nombre": "Yasaf",
       "puntos": 0
     }
   ]
