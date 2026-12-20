@@ -3,7 +3,14 @@
   "formato": "Avanzado",
   "estado": "en_curso",
   "ronda": 1,
-  "actualizado": "2026-12-19 21:37",
+  "torneoId": "tmxvb2cuxkv9u3j",
+  "tiempoFin": 1797740861489,
+  "tiempoCorriendo": true,
+  "tiempoAgotado": false,
+  "tiempoRestanteSeg": 2396,
+  "tiempoTotalSeg": 3000,
+  "actualizado": "2026-12-19 21:47",
+  "fechaISO": "2026-12-20T03:47:45.922Z",
   "mesas": [
     {
       "mesa": 1,
