@@ -3,7 +3,7 @@
   "formato": "Avanzado",
   "estado": "en_curso",
   "ronda": 3,
-  "actualizado": "2026-12-19 18:30",
+  "actualizado": "2026-12-19 18:38",
   "mesas": [
     {
       "mesa": 1,
@@ -21,7 +21,7 @@
       "mesa": 3,
       "a": "Mcfly",
       "b": "Gerardo",
-      "resultado": ""
+      "resultado": "Ganó Gerardo"
     },
     {
       "mesa": 4,
@@ -36,23 +36,23 @@
       "puntos": 9
     },
     {
-      "nombre": "Yasaf",
+      "nombre": "Gerardo",
       "puntos": 6
     },
     {
-      "nombre": "Gerardo",
-      "puntos": 3
+      "nombre": "Yasaf",
+      "puntos": 6
     },
     {
       "nombre": "Mickey",
       "puntos": 3
     },
     {
-      "nombre": "Mcfly",
+      "nombre": "Jarras",
       "puntos": 3
     },
     {
-      "nombre": "Jarras",
+      "nombre": "Mcfly",
       "puntos": 3
     },
     {
