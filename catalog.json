@@ -1,6 +1,6 @@
 {
  "store": "Formatos Originales Store",
- "versionCatalogo": 56,
+ "versionCatalogo": 57,
  "apps": [
   {
    "id": "formatos-store",
@@ -119,11 +119,11 @@
   {
    "id": "duelo-total",
    "nombre": "Duelo del Milenio Total",
-   "version": "1.15",
+   "version": "1.16",
    "categoria": "Torneo",
    "icono": "👁️",
    "color": "#6d28d9",
-   "descripcion": "Torneo, Modo Juez y Calculadora LP en una sola app, con QR de pareos para que los jugadores escaneen y desbloqueables Duel Monsters y GX. 🔒 Solo con la clave de Keyzu o una clave de descarga FO-XXXX-XXXX.",
+   "descripcion": "Torneo, Modo Juez y Calculadora LP en una sola app, con QR de pareos para que los jugadores escaneen y desbloqueables Duel Monsters y GX. 🔒 Solo con la clave de Keyzu o una clave de descarga FO-XXXX-XXXX. v1.16: la pregunta del Modo Juez se guarda y sigue analizando aunque cambies de ventana; al volver está la respuesta.",
    "descarga": null,
    "bloqueada": true,
    "clave": true
