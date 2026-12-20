@@ -3,7 +3,7 @@
   "formato": "Avanzado",
   "estado": "en_curso",
   "ronda": 3,
-  "actualizado": "2026-12-19 18:00",
+  "actualizado": "2026-12-19 18:04",
   "mesas": [
     {
       "mesa": 1,
@@ -27,7 +27,7 @@
       "mesa": 4,
       "a": "Jarras",
       "b": "Santiago",
-      "resultado": ""
+      "resultado": "Ganó Jarras"
     }
   ],
   "posiciones": [
@@ -52,11 +52,11 @@
       "puntos": 3
     },
     {
-      "nombre": "Santiago",
-      "puntos": 0
+      "nombre": "Jarras",
+      "puntos": 3
     },
     {
-      "nombre": "Jarras",
+      "nombre": "Santiago",
       "puntos": 0
     }
   ]
