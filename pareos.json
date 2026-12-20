@@ -3,37 +3,37 @@
   "formato": "Avanzado",
   "estado": "en_curso",
   "ronda": 1,
-  "torneoId": "tmxvcvo5o4cv5tm",
-  "tiempoFin": 1797744588048,
+  "torneoId": "tmxvdblmn8kjnnz",
+  "tiempoFin": 1797745297928,
   "tiempoCorriendo": true,
   "tiempoAgotado": false,
-  "tiempoRestanteSeg": 2374,
+  "tiempoRestanteSeg": 2998,
   "tiempoTotalSeg": 3000,
-  "actualizado": "2026-12-19 22:50",
-  "fechaISO": "2026-12-20T04:50:13.573Z",
+  "actualizado": "2026-12-19 22:51",
+  "fechaISO": "2026-12-20T04:51:39.444Z",
   "mesas": [
     {
       "mesa": 1,
-      "a": "Santiago",
-      "b": "Bárcenas",
+      "a": "Yasaf",
+      "b": "Jarras",
       "resultado": ""
     },
     {
       "mesa": 2,
-      "a": "Yasaf",
-      "b": "Keyzu",
-      "resultado": ""
-    },
-    {
-      "mesa": 3,
-      "a": "Jarras",
+      "a": "Mcfly",
       "b": "Gerardo",
       "resultado": ""
     },
     {
+      "mesa": 3,
+      "a": "Santiago",
+      "b": "Mickey",
+      "resultado": ""
+    },
+    {
       "mesa": 4,
-      "a": "Mickey",
-      "b": "Mcfly",
+      "a": "Keyzu",
+      "b": "Bárcenas",
       "resultado": ""
     }
   ],
