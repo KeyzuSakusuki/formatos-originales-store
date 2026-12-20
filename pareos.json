@@ -7,16 +7,16 @@
   "tiempoFin": 1797743202217,
   "tiempoCorriendo": true,
   "tiempoAgotado": false,
-  "tiempoRestanteSeg": 2998,
+  "tiempoRestanteSeg": 2925,
   "tiempoTotalSeg": 3000,
-  "actualizado": "2026-12-19 22:16",
-  "fechaISO": "2026-12-20T04:16:43.727Z",
+  "actualizado": "2026-12-19 22:17",
+  "fechaISO": "2026-12-20T04:17:57.426Z",
   "mesas": [
     {
       "mesa": 1,
       "a": "Keyzu",
       "b": "Gerardo",
-      "resultado": ""
+      "resultado": "Ganó Keyzu"
     },
     {
       "mesa": 2,
@@ -40,15 +40,11 @@
   "posiciones": [
     {
       "nombre": "Keyzu",
-      "puntos": 6
+      "puntos": 9
     },
     {
       "nombre": "Gerardo",
       "puntos": 6
-    },
-    {
-      "nombre": "Bárcenas",
-      "puntos": 3
     },
     {
       "nombre": "Jarras",
@@ -56,6 +52,10 @@
     },
     {
       "nombre": "Mickey",
+      "puntos": 3
+    },
+    {
+      "nombre": "Bárcenas",
       "puntos": 3
     },
     {
