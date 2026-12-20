@@ -1,6 +1,6 @@
 {
  "store": "Formatos Originales Store",
- "versionCatalogo": 61,
+ "versionCatalogo": 62,
  "apps": [
   {
    "id": "formatos-store",
@@ -95,21 +95,21 @@
   {
    "id": "liga-jugadores",
    "nombre": "Formatos Originales",
-   "version": "0.24",
+   "version": "0.25",
    "categoria": "Torneo",
    "icono": "⚔️",
    "color": "#0ea5e9",
-   "descripcion": "Pareos con mesa/rival, posiciones, Mis duelos, deck con cartitas, buscador de cartas en español y registro central. v0.24: al acabar la ronda o anunciarse el ganador el cronómetro se detiene, se muestra el ganador y Win/Lose/Doble lose se desactivan. Skin azul casi negro + violeta, logo intacto, Mi partida con WIN/LOSE grandes, Doble lose solo al acabarse el tiempo y Pedir ayuda al juez; el aviso llega a Torneo y Duelo Total.",
+   "descripcion": "Pareos con mesa/rival, posiciones, Mis duelos, deck con cartitas, buscador de cartas en español y registro central. v0.24: al acabar la ronda o anunciarse el ganador el cronómetro se detiene, se muestra el ganador y Win/Lose/Doble lose se desactivan. Skin azul casi negro + violeta, logo intacto, Mi partida con WIN/LOSE grandes, Doble lose solo al acabarse el tiempo y Pedir ayuda al juez; el aviso llega a Torneo y Duelo Total. v0.25: el cronómetro ya no se queda en pausa falsa 50:00; sincroniza tiempoCorriendo/tiempoFin al iniciar/pausar la ronda y una pausa vieja de fuente atrasada no lo detiene.",
    "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/liga-jugadores.apk"
   },
   {
    "id": "torneo",
    "nombre": "Torneo Yu-Gi-Oh!",
-   "version": "3.14",
+   "version": "3.15",
    "categoria": "Torneo",
    "icono": "🏆",
    "color": "#6d5cff",
-   "descripcion": "Organiza torneos: registro, rondas suizas, posiciones, historial de la Liga y QR de pareos para que los jugadores escaneen. 🔒 Para bajarla por primera vez pide permiso a Keyzu o canjea una clave de descarga FO-XXXX-XXXX con «Tengo clave de descarga»; si ya la tienes instalada, se actualiza directo. v3.13: skin FO jugadores (azul casi negro + violeta, logo intacto), aviso resaltado y notificación del teléfono con sonido aunque juegues contra el bot o la app quede en fondo, actualización rápida cada 2 segundos y botón ↻ Actualizar avisos en el recuadro. v3.12: panel de avisos visible también sin torneo activo. v3.11: panel 🔔 Avisos de jugadores sincronizado con la app de jugadores (WIN/LOSE/Doble lose y pedidos de ayuda por mesa, con botón Aplicar resultado) y cronómetro de ronda publicado a los pareos. v3.14: el texto del ganador se restaura al subir su foto y al compartir.",
+   "descripcion": "Organiza torneos: registro, rondas suizas, posiciones, historial de la Liga y QR de pareos para que los jugadores escaneen. 🔒 Para bajarla por primera vez pide permiso a Keyzu o canjea una clave de descarga FO-XXXX-XXXX con «Tengo clave de descarga»; si ya la tienes instalada, se actualiza directo. v3.13: skin FO jugadores (azul casi negro + violeta, logo intacto), aviso resaltado y notificación del teléfono con sonido aunque juegues contra el bot o la app quede en fondo, actualización rápida cada 2 segundos y botón ↻ Actualizar avisos en el recuadro. v3.12: panel de avisos visible también sin torneo activo. v3.11: panel 🔔 Avisos de jugadores sincronizado con la app de jugadores (WIN/LOSE/Doble lose y pedidos de ayuda por mesa, con botón Aplicar resultado) y cronómetro de ronda publicado a los pareos. v3.14: el texto del ganador se restaura al subir su foto y al compartir. v3.15: iniciar/pausar/reiniciar/fijar el cronómetro publica de una a jugadores (tiempoCorriendo/tiempoFin con fechaISO en segundos).",
    "descarga": null,
    "bloqueada": true,
    "permiso": true,
@@ -119,11 +119,11 @@
   {
    "id": "duelo-total",
    "nombre": "Duelo del Milenio Total",
-   "version": "1.20",
+   "version": "1.21",
    "categoria": "Torneo",
    "icono": "👁️",
    "color": "#6d5cff",
-   "descripcion": "Torneo, Modo Juez y Calculadora LP en una sola app, con QR de pareos y desbloqueables Duel Monsters y GX. 🔒 Primera descarga solo con la clave de Keyzu o clave FO-XXXX-XXXX; si ya la tienes instalada, se actualiza directo sin clave. v1.19: skin FO jugadores en Torneo, Modo Juez y Calculadora (azul casi negro + violeta, logo intacto), aviso resaltado y notificación del teléfono con sonido aunque juegues contra el bot, cambies de pestaña o la app quede en fondo, actualización rápida cada 2 segundos y botón ↻ Actualizar avisos en el recuadro. v1.18: panel 🔔 Avisos de jugadores visible también sin torneo activo y cronómetro publicado con fecha exacta para sincronizar a jugadores. v1.20: el texto del ganador se restaura al subir su foto y al compartir.",
+   "descripcion": "Torneo, Modo Juez y Calculadora LP en una sola app, con QR de pareos y desbloqueables Duel Monsters y GX. 🔒 Primera descarga solo con la clave de Keyzu o clave FO-XXXX-XXXX; si ya la tienes instalada, se actualiza directo sin clave. v1.19: skin FO jugadores en Torneo, Modo Juez y Calculadora (azul casi negro + violeta, logo intacto), aviso resaltado y notificación del teléfono con sonido aunque juegues contra el bot, cambies de pestaña o la app quede en fondo, actualización rápida cada 2 segundos y botón ↻ Actualizar avisos en el recuadro. v1.18: panel 🔔 Avisos de jugadores visible también sin torneo activo y cronómetro publicado con fecha exacta para sincronizar a jugadores. v1.20: el texto del ganador se restaura al subir su foto y al compartir. v1.21: reiniciar/fijar el cronómetro también publica a jugadores; iniciar/pausar ya publicaba, sin pausa falsa 50:00.",
    "descarga": null,
    "bloqueada": true,
    "clave": true,
