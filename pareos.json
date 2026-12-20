@@ -7,10 +7,10 @@
   "tiempoFin": 1797743202217,
   "tiempoCorriendo": true,
   "tiempoAgotado": false,
-  "tiempoRestanteSeg": 2793,
+  "tiempoRestanteSeg": 2714,
   "tiempoTotalSeg": 3000,
-  "actualizado": "2026-12-19 22:20",
-  "fechaISO": "2026-12-20T04:20:08.946Z",
+  "actualizado": "2026-12-19 22:21",
+  "fechaISO": "2026-12-20T04:21:27.831Z",
   "mesas": [
     {
       "mesa": 1,
@@ -22,7 +22,7 @@
       "mesa": 2,
       "a": "Mickey",
       "b": "Bárcenas",
-      "resultado": ""
+      "resultado": "Ganó Mickey"
     },
     {
       "mesa": 3,
@@ -47,11 +47,11 @@
       "puntos": 6
     },
     {
-      "nombre": "Jarras",
-      "puntos": 3
+      "nombre": "Mickey",
+      "puntos": 6
     },
     {
-      "nombre": "Mickey",
+      "nombre": "Jarras",
       "puntos": 3
     },
     {
