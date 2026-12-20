@@ -1,6 +1,6 @@
 {
  "store": "Formatos Originales Store",
- "versionCatalogo": 65,
+ "versionCatalogo": 66,
  "apps": [
   {
    "id": "formatos-store",
@@ -95,21 +95,21 @@
   {
    "id": "liga-jugadores",
    "nombre": "Formatos Originales",
-   "version": "0.28",
+   "version": "0.29",
    "categoria": "Torneo",
    "icono": "⚔️",
    "color": "#0ea5e9",
-   "descripcion": "Pareos solo por QR: escanea el QR de cada ronda (mesa, rival y cronómetro), sin esperar GitHub. WIN/LOSE/Doble lose y pedir ayuda al juez siguen llegando a Torneo y Duelo Total. Skin azul casi negro + violeta, buscador de cartas y registro central.",
+   "descripcion": "Pareos solo por QR: escanea el QR de cada ronda (mesa, rival y cronómetro), sin esperar GitHub. WIN/LOSE/Doble lose y pedir ayuda al juez siguen llegando a Torneo y Duelo Total. Skin azul casi negro + violeta, buscador de cartas y registro central. v0.29: QR con cronómetro corriendo real (EN CURSO al escanear tras iniciar).",
    "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/liga-jugadores.apk"
   },
   {
    "id": "torneo",
    "nombre": "Torneo Yu-Gi-Oh!",
-   "version": "3.16",
+   "version": "3.17",
    "categoria": "Torneo",
    "icono": "🏆",
    "color": "#6d5cff",
-   "descripcion": "Torneo Yu-Gi-Oh!: al lanzar cada ronda muestra el QR para que los jugadores escaneen mesa, rival y cronómetro. Recibe WIN/LOSE/ayuda de la app de jugadores con aviso resaltado y notificación con sonido.",
+   "descripcion": "Torneo Yu-Gi-Oh!: al lanzar cada ronda muestra el QR para que los jugadores escaneen mesa, rival y cronómetro. Recibe WIN/LOSE/ayuda de la app de jugadores con aviso resaltado y notificación con sonido. v3.17: el QR en pantalla se regenera solo al iniciar/pausar el cronómetro, ya no queda el QR viejo en pausa.",
    "descarga": null,
    "bloqueada": true,
    "permiso": true,
@@ -119,11 +119,11 @@
   {
    "id": "duelo-total",
    "nombre": "Duelo del Milenio Total",
-   "version": "1.22",
+   "version": "1.23",
    "categoria": "Torneo",
    "icono": "👁️",
    "color": "#6d5cff",
-   "descripcion": "Torneo + Modo Juez + calculadora LP: al lanzar cada ronda muestra el QR para que los jugadores escaneen mesa, rival y cronómetro. Recibe WIN/LOSE/ayuda con aviso resaltado y notificación con sonido.",
+   "descripcion": "Torneo + Modo Juez + calculadora LP: al lanzar cada ronda muestra el QR para que los jugadores escaneen mesa, rival y cronómetro. Recibe WIN/LOSE/ayuda con aviso resaltado y notificación con sonido. v1.23: el QR en pantalla se regenera solo al iniciar/pausar el cronómetro, ya no queda el QR viejo en pausa.",
    "descarga": null,
    "bloqueada": true,
    "clave": true,
