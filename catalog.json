@@ -1,6 +1,6 @@
 {
  "store": "Formatos Originales Store",
- "versionCatalogo": 66,
+ "versionCatalogo": 67,
  "apps": [
   {
    "id": "formatos-store",
@@ -95,11 +95,11 @@
   {
    "id": "liga-jugadores",
    "nombre": "Formatos Originales",
-   "version": "0.29",
+   "version": "0.30",
    "categoria": "Torneo",
    "icono": "⚔️",
    "color": "#0ea5e9",
-   "descripcion": "Pareos solo por QR: escanea el QR de cada ronda (mesa, rival y cronómetro), sin esperar GitHub. WIN/LOSE/Doble lose y pedir ayuda al juez siguen llegando a Torneo y Duelo Total. Skin azul casi negro + violeta, buscador de cartas y registro central. v0.29: QR con cronómetro corriendo real (EN CURSO al escanear tras iniciar).",
+   "descripcion": "Pareos solo por QR: escanea el QR de cada ronda (mesa y rival), sin esperar GitHub. WIN/LOSE/Doble lose y pedir ayuda al juez siguen llegando a Torneo y Duelo Total. Skin azul casi negro + violeta, buscador de cartas y registro central. v0.30: sin cronómetro en jugadores (no sincronizaba bien); Doble lose manual cuando el juez anuncie tiempo agotado y botón de ayuda con cooldown de 30 segundos.",
    "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/liga-jugadores.apk"
   },
   {
