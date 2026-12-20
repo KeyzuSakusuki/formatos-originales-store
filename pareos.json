@@ -2,64 +2,64 @@
   "torneo": "Torneo Avanzado",
   "formato": "Avanzado",
   "estado": "en_curso",
-  "ronda": 1,
+  "ronda": 2,
   "torneoId": "tmxvb3poe6xcs0o",
-  "tiempoFin": 1797741593680,
+  "tiempoFin": 1797742704088,
   "tiempoCorriendo": true,
   "tiempoAgotado": false,
-  "tiempoRestanteSeg": 1994,
+  "tiempoRestanteSeg": 2998,
   "tiempoTotalSeg": 3000,
-  "actualizado": "2026-12-19 22:06",
-  "fechaISO": "2026-12-20T04:06:39.298Z",
+  "actualizado": "2026-12-19 22:08",
+  "fechaISO": "2026-12-20T04:08:25.611Z",
   "mesas": [
     {
       "mesa": 1,
-      "a": "Keyzu",
-      "b": "Mickey",
-      "resultado": "Ganó Keyzu"
-    },
-    {
-      "mesa": 2,
-      "a": "Santiago",
-      "b": "Bárcenas",
+      "a": "Jarras",
+      "b": "Keyzu",
       "resultado": ""
     },
     {
-      "mesa": 3,
-      "a": "Mcfly",
+      "mesa": 2,
+      "a": "Bárcenas",
       "b": "Gerardo",
       "resultado": ""
     },
     {
+      "mesa": 3,
+      "a": "Yasaf",
+      "b": "Santiago",
+      "resultado": ""
+    },
+    {
       "mesa": 4,
-      "a": "Jarras",
-      "b": "Yasaf",
+      "a": "Mcfly",
+      "b": "Mickey",
       "resultado": ""
     }
   ],
   "posiciones": [
     {
+      "nombre": "Bárcenas",
+      "puntos": 3
+    },
+    {
+      "nombre": "Gerardo",
+      "puntos": 3
+    },
+    {
+      "nombre": "Jarras",
+      "puntos": 3
+    },
+    {
       "nombre": "Keyzu",
       "puntos": 3
     },
     {
-      "nombre": "Mickey",
-      "puntos": 0
-    },
-    {
-      "nombre": "Bárcenas",
-      "puntos": 0
-    },
-    {
-      "nombre": "Gerardo",
-      "puntos": 0
-    },
-    {
-      "nombre": "Jarras",
-      "puntos": 0
-    },
-    {
       "nombre": "Mcfly",
+      "puntos": 0
+    },
+    {
+      "nombre": "Mickey",
       "puntos": 0
     },
     {
