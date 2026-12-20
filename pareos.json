@@ -4,13 +4,13 @@
   "estado": "en_curso",
   "ronda": 1,
   "torneoId": "tmxvcvo5o4cv5tm",
-  "tiempoFin": 0,
-  "tiempoCorriendo": false,
+  "tiempoFin": 1797744588048,
+  "tiempoCorriendo": true,
   "tiempoAgotado": false,
-  "tiempoRestanteSeg": 3000,
+  "tiempoRestanteSeg": 2374,
   "tiempoTotalSeg": 3000,
-  "actualizado": "2026-12-19 22:39",
-  "fechaISO": "2026-12-20T04:39:47.021Z",
+  "actualizado": "2026-12-19 22:50",
+  "fechaISO": "2026-12-20T04:50:13.573Z",
   "mesas": [
     {
       "mesa": 1,
