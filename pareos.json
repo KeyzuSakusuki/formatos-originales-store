@@ -4,13 +4,13 @@
   "estado": "en_curso",
   "ronda": 3,
   "torneoId": "tmxvb3poe6xcs0o",
-  "tiempoFin": 1797743202217,
-  "tiempoCorriendo": true,
+  "tiempoFin": 0,
+  "tiempoCorriendo": false,
   "tiempoAgotado": false,
-  "tiempoRestanteSeg": 2714,
+  "tiempoRestanteSeg": 2700,
   "tiempoTotalSeg": 3000,
-  "actualizado": "2026-12-19 22:21",
-  "fechaISO": "2026-12-20T04:21:27.831Z",
+  "actualizado": "2026-12-19 22:36",
+  "fechaISO": "2026-12-20T04:36:35.317Z",
   "mesas": [
     {
       "mesa": 1,
@@ -28,13 +28,13 @@
       "mesa": 3,
       "a": "Yasaf",
       "b": "Mcfly",
-      "resultado": ""
+      "resultado": "Ganó Mcfly"
     },
     {
       "mesa": 4,
       "a": "Jarras",
       "b": "Santiago",
-      "resultado": ""
+      "resultado": "Ganó Jarras"
     }
   ],
   "posiciones": [
@@ -52,6 +52,10 @@
     },
     {
       "nombre": "Jarras",
+      "puntos": 6
+    },
+    {
+      "nombre": "Mcfly",
       "puntos": 3
     },
     {
@@ -61,10 +65,6 @@
     {
       "nombre": "Yasaf",
       "puntos": 3
-    },
-    {
-      "nombre": "Mcfly",
-      "puntos": 0
     },
     {
       "nombre": "Santiago",
