@@ -1,15 +1,15 @@
 {
  "store": "Formatos Originales Store",
- "versionCatalogo": 58,
+ "versionCatalogo": 59,
  "apps": [
   {
    "id": "formatos-store",
    "nombre": "Formatos Originales Store",
-   "version": "3.11",
+   "version": "3.12",
    "categoria": "Utilidades",
    "icono": "🛍️",
    "color": "#2563eb",
-   "descripcion": "La propia Store, con logo propio nuevo: se actualiza desde aquí mismo y te avisa en el celular cuando ocupe actualización, sin bajar el APK a mano.",
+   "descripcion": "La propia Store, con logo propio: se actualiza desde aquí mismo y avisa cuando ocupe actualización. v3.12: Duelo Total ya instalado se actualiza directo sin clave (la clave sigue para la primera descarga).",
    "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/formatos-store.apk"
   },
   {
@@ -95,21 +95,21 @@
   {
    "id": "liga-jugadores",
    "nombre": "Formatos Originales",
-   "version": "0.22",
+   "version": "0.23",
    "categoria": "Torneo",
    "icono": "⚔️",
    "color": "#0ea5e9",
-   "descripcion": "Pareos con mesa/rival, posiciones, Mis duelos, deck con cartitas, buscador de cartas en español y registro central. v0.22: tema visual nuevo en toda la app (logo igual), módulo Reporta tu resultado con botones grandes WIN/LOSE, Doble lose solo al acabarse el tiempo de ronda y botón Pedir ayuda al juez; el aviso llega sincronizado a Torneo y Duelo Total.",
+   "descripcion": "Pareos con mesa/rival, posiciones, Mis duelos, deck con cartitas, buscador de cartas en español y registro central. v0.23: skin completa igual a la imagen aprobada en toda la app (azul casi negro + violeta, logo intacto), Mi partida con cronómetro de ronda sincronizado, WIN/LOSE grandes, Doble lose solo al acabarse el tiempo y Pedir ayuda al juez; el aviso llega a Torneo y Duelo Total.",
    "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/liga-jugadores.apk"
   },
   {
    "id": "torneo",
    "nombre": "Torneo Yu-Gi-Oh!",
-   "version": "3.11",
+   "version": "3.12",
    "categoria": "Torneo",
    "icono": "🏆",
    "color": "#ca8a04",
-   "descripcion": "Organiza torneos: registro, rondas suizas, posiciones, historial de la Liga y QR de pareos para que los jugadores escaneen. 🔒 Para bajarla por primera vez pide permiso a Keyzu o canjea una clave de descarga FO-XXXX-XXXX con «Tengo clave de descarga»; si ya la tienes instalada, se actualiza directo. v3.11: panel 🔔 Avisos de jugadores sincronizado con la app de jugadores (WIN/LOSE/Doble lose y pedidos de ayuda por mesa, con botón Aplicar resultado) y cronómetro de ronda publicado a los pareos.",
+   "descripcion": "Organiza torneos: registro, rondas suizas, posiciones, historial de la Liga y QR de pareos para que los jugadores escaneen. 🔒 Para bajarla por primera vez pide permiso a Keyzu o canjea una clave de descarga FO-XXXX-XXXX con «Tengo clave de descarga»; si ya la tienes instalada, se actualiza directo. v3.12: panel de avisos visible también sin torneo activo. v3.11: panel 🔔 Avisos de jugadores sincronizado con la app de jugadores (WIN/LOSE/Doble lose y pedidos de ayuda por mesa, con botón Aplicar resultado) y cronómetro de ronda publicado a los pareos.",
    "descarga": null,
    "bloqueada": true,
    "permiso": true,
@@ -119,14 +119,16 @@
   {
    "id": "duelo-total",
    "nombre": "Duelo del Milenio Total",
-   "version": "1.17",
+   "version": "1.18",
    "categoria": "Torneo",
    "icono": "👁️",
    "color": "#6d28d9",
-   "descripcion": "Torneo, Modo Juez y Calculadora LP en una sola app, con QR de pareos para que los jugadores escaneen y desbloqueables Duel Monsters y GX. 🔒 Solo con la clave de Keyzu o una clave de descarga FO-XXXX-XXXX. v1.16: la pregunta del Modo Juez se guarda y sigue analizando aunque cambies de ventana; al volver está la respuesta. v1.17: panel 🔔 Avisos de jugadores sincronizado con la app de jugadores (WIN/LOSE/Doble lose y pedidos de ayuda por mesa, con botón Aplicar resultado) y cronómetro de ronda publicado a los pareos.",
+   "descripcion": "Torneo, Modo Juez y Calculadora LP en una sola app, con QR de pareos y desbloqueables Duel Monsters y GX. 🔒 Primera descarga solo con la clave de Keyzu o clave FO-XXXX-XXXX; si ya la tienes instalada, se actualiza directo sin clave. v1.18: panel 🔔 Avisos de jugadores visible también sin torneo activo y cronómetro publicado con fecha exacta para sincronizar a jugadores.",
    "descarga": null,
    "bloqueada": true,
-   "clave": true
+   "clave": true,
+   "actualizableSinPermiso": true,
+   "descargaActualizacion": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/duelo-total.apk"
   },
   {
    "id": "minis-pet-yugi",
