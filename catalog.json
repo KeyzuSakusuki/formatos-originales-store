@@ -1,6 +1,6 @@
 {
  "store": "Formatos Originales Store",
- "versionCatalogo": 62,
+ "versionCatalogo": 63,
  "apps": [
   {
    "id": "formatos-store",
@@ -95,11 +95,11 @@
   {
    "id": "liga-jugadores",
    "nombre": "Formatos Originales",
-   "version": "0.25",
+   "version": "0.26",
    "categoria": "Torneo",
    "icono": "⚔️",
    "color": "#0ea5e9",
-   "descripcion": "Pareos con mesa/rival, posiciones, Mis duelos, deck con cartitas, buscador de cartas en español y registro central. v0.24: al acabar la ronda o anunciarse el ganador el cronómetro se detiene, se muestra el ganador y Win/Lose/Doble lose se desactivan. Skin azul casi negro + violeta, logo intacto, Mi partida con WIN/LOSE grandes, Doble lose solo al acabarse el tiempo y Pedir ayuda al juez; el aviso llega a Torneo y Duelo Total. v0.25: el cronómetro ya no se queda en pausa falsa 50:00; sincroniza tiempoCorriendo/tiempoFin al iniciar/pausar la ronda y una pausa vieja de fuente atrasada no lo detiene.",
+   "descripcion": "Pareos con mesa/rival, posiciones, Mis duelos, deck con cartitas, buscador de cartas en español y registro central. v0.24: al acabar la ronda o anunciarse el ganador el cronómetro se detiene, se muestra el ganador y Win/Lose/Doble lose se desactivan. Skin azul casi negro + violeta, logo intacto, Mi partida con WIN/LOSE grandes, Doble lose solo al acabarse el tiempo y Pedir ayuda al juez; el aviso llega a Torneo y Duelo Total. v0.25: el cronómetro ya no se queda en pausa falsa 50:00; sincroniza tiempoCorriendo/tiempoFin al iniciar/pausar la ronda y una pausa vieja de fuente atrasada no lo detiene. v0.26: sincronización rápida con Torneo/Duelo Total: revisión cada 3 s en torneo (5 s esperando, 20 s finalizado, nada con la app oculta), dato nuevo se pinta sin esperar a la fuente lenta y sin cambios no repinta, para no gastar batería de más.",
    "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/liga-jugadores.apk"
   },
   {
