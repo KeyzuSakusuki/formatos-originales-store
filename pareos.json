@@ -2,39 +2,39 @@
   "torneo": "Torneo Avanzado",
   "formato": "Avanzado",
   "estado": "en_curso",
-  "ronda": 1,
+  "ronda": 2,
   "torneoId": "tmxvdblmn8kjnnz",
-  "tiempoFin": 1797745297928,
+  "tiempoFin": 1797748125787,
   "tiempoCorriendo": true,
   "tiempoAgotado": false,
-  "tiempoRestanteSeg": 186,
+  "tiempoRestanteSeg": 2167,
   "tiempoTotalSeg": 3000,
-  "actualizado": "2026-12-19 23:38",
-  "fechaISO": "2026-12-20T05:38:32.037Z",
+  "actualizado": "2026-12-19 23:52",
+  "fechaISO": "2026-12-20T05:52:38.856Z",
   "mesas": [
     {
       "mesa": 1,
-      "a": "Yasaf",
+      "a": "Keyzu",
       "b": "Jarras",
-      "resultado": "Ganó Jarras"
+      "resultado": ""
     },
     {
       "mesa": 2,
       "a": "Mcfly",
-      "b": "Gerardo",
-      "resultado": "Doble derrota · 0 pts para ambos"
+      "b": "Mickey",
+      "resultado": ""
     },
     {
       "mesa": 3,
       "a": "Santiago",
-      "b": "Mickey",
-      "resultado": "Doble derrota · 0 pts para ambos"
+      "b": "Gerardo",
+      "resultado": ""
     },
     {
       "mesa": 4,
-      "a": "Keyzu",
+      "a": "Yasaf",
       "b": "Bárcenas",
-      "resultado": "Ganó Keyzu"
+      "resultado": ""
     }
   ],
   "posiciones": [
