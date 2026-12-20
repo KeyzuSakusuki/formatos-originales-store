@@ -1,6 +1,6 @@
 {
  "store": "Formatos Originales Store",
- "versionCatalogo": 57,
+ "versionCatalogo": 58,
  "apps": [
   {
    "id": "formatos-store",
@@ -95,21 +95,21 @@
   {
    "id": "liga-jugadores",
    "nombre": "Formatos Originales",
-   "version": "0.21",
+   "version": "0.22",
    "categoria": "Torneo",
    "icono": "⚔️",
    "color": "#0ea5e9",
-   "descripcion": "Para jugadores: pareos y posiciones en vivo, plan B con QR escaneable con la cámara si no cargan solos, mis duelos y registro de torneos con botón para borrarlos, avisos de ronda, decks guardados con precio de referencia y mandar tu deck como imagen con las cartas por WhatsApp. Buscador de cartas en español/inglés con efecto en español, favoritas, rareza e impresiones. v0.21: los pareos se actualizan solos cada 10 s en cualquier pestaña y al volver a la app; una fuente lenta (raw/Pages) ya no bloquea a la otra, el QR carga los pareos al momento y después el auto-refresco sigue trayendo rondas nuevas. Limpiar pareos quita el aviso de torneo cancelado y no se reinserta aunque se republice; un cancelado viejo ya no tapa ni cancela el torneo activo.",
+   "descripcion": "Pareos con mesa/rival, posiciones, Mis duelos, deck con cartitas, buscador de cartas en español y registro central. v0.22: tema visual nuevo en toda la app (logo igual), módulo Reporta tu resultado con botones grandes WIN/LOSE, Doble lose solo al acabarse el tiempo de ronda y botón Pedir ayuda al juez; el aviso llega sincronizado a Torneo y Duelo Total.",
    "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/liga-jugadores.apk"
   },
   {
    "id": "torneo",
    "nombre": "Torneo Yu-Gi-Oh!",
-   "version": "3.10",
+   "version": "3.11",
    "categoria": "Torneo",
    "icono": "🏆",
    "color": "#ca8a04",
-   "descripcion": "Organiza torneos: registro, rondas suizas, posiciones, historial de la Liga y QR de pareos para que los jugadores escaneen. 🔒 Para bajarla por primera vez pide permiso a Keyzu o canjea una clave de descarga FO-XXXX-XXXX con «Tengo clave de descarga»; si ya la tienes instalada, se actualiza directo.",
+   "descripcion": "Organiza torneos: registro, rondas suizas, posiciones, historial de la Liga y QR de pareos para que los jugadores escaneen. 🔒 Para bajarla por primera vez pide permiso a Keyzu o canjea una clave de descarga FO-XXXX-XXXX con «Tengo clave de descarga»; si ya la tienes instalada, se actualiza directo. v3.11: panel 🔔 Avisos de jugadores sincronizado con la app de jugadores (WIN/LOSE/Doble lose y pedidos de ayuda por mesa, con botón Aplicar resultado) y cronómetro de ronda publicado a los pareos.",
    "descarga": null,
    "bloqueada": true,
    "permiso": true,
@@ -119,11 +119,11 @@
   {
    "id": "duelo-total",
    "nombre": "Duelo del Milenio Total",
-   "version": "1.16",
+   "version": "1.17",
    "categoria": "Torneo",
    "icono": "👁️",
    "color": "#6d28d9",
-   "descripcion": "Torneo, Modo Juez y Calculadora LP en una sola app, con QR de pareos para que los jugadores escaneen y desbloqueables Duel Monsters y GX. 🔒 Solo con la clave de Keyzu o una clave de descarga FO-XXXX-XXXX. v1.16: la pregunta del Modo Juez se guarda y sigue analizando aunque cambies de ventana; al volver está la respuesta.",
+   "descripcion": "Torneo, Modo Juez y Calculadora LP en una sola app, con QR de pareos para que los jugadores escaneen y desbloqueables Duel Monsters y GX. 🔒 Solo con la clave de Keyzu o una clave de descarga FO-XXXX-XXXX. v1.16: la pregunta del Modo Juez se guarda y sigue analizando aunque cambies de ventana; al volver está la respuesta. v1.17: panel 🔔 Avisos de jugadores sincronizado con la app de jugadores (WIN/LOSE/Doble lose y pedidos de ayuda por mesa, con botón Aplicar resultado) y cronómetro de ronda publicado a los pareos.",
    "descarga": null,
    "bloqueada": true,
    "clave": true
