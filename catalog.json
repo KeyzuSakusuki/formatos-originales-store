@@ -1,6 +1,6 @@
 {
  "store": "Formatos Originales Store",
- "versionCatalogo": 70,
+ "versionCatalogo": 71,
  "apps": [
   {
    "id": "formatos-store",
@@ -25,11 +25,11 @@
   {
    "id": "vanguard-pro",
    "nombre": "CF-Vanguard Pro",
-   "version": "0.77",
+   "version": "0.78",
    "categoria": "Juegos",
    "icono": "⚔️",
    "color": "#2563eb",
-   "descripcion": "Juego tipo Dear Days con Liael=Odium personal y rivales PC. v0.77: sección Decks de PC en el menú principal; los 10 decks nuevos están bloqueados y se liberan por 10 wins cada uno (cada victoria vs PC suma 1 win) para ver su receta, copiarla a Mis decks y modificarla sin tocar el deck de PC. La PC también puede jugar contra tus decks creados. 19 decks PC, catálogo 506 cartas. Online por sala con código.",
+   "descripcion": "Juego tipo Dear Days con Liael=Odium personal y rivales PC. v0.78: imagen oficial de Galaxy Central Prison, Galactolus y del crest Energy Generator (constructor, receta y campo); pantalla Decks de PC sin corte ni movimiento a la derecha; auditoría de imágenes: las 506 cartas del catálogo y los 19 decks PC tienen imagen, sin portadas provisionales. Decks de PC bloqueados se liberan por 10 wins para ver/copiar receta. Online por sala con código.",
    "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/vanguard-juego.apk"
   },
   {
