@@ -1,6 +1,6 @@
 {
  "store": "Formatos Originales Store",
- "versionCatalogo": 75,
+ "versionCatalogo": 76,
  "apps": [
   {
    "id": "formatos-store",
@@ -36,12 +36,13 @@
   {
    "id": "busca-precios",
    "nombre": "Busca precios Tcg",
-   "version": "1.8",
+   "version": "1.9",
    "categoria": "Utilidades",
    "icono": "💰",
    "color": "#d97706",
-   "descripcion": "Precios de cartas de 10 TCG por impresión y rareza, México en pesos vs fuera, favoritos e historial. Toca una carta y se abre su detalle: fecha de salida, condición y estado del mercado (tendencia y promedios cuando la fuente los trae; lo que no confirma se marca no disponible, sin inventar).",
-   "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/busca-precios-tcg.apk"
+   "descripcion": "Precios de cartas de 10 TCG por impresión y rareza, México en pesos vs fuera, favoritos e historial. Dólar y euro se actualizan solos al conectarte a internet (Frankfurter, con respaldo); sin internet se usa el último guardado o el que pongas a mano. Toca una carta y se abre su detalle: fecha de salida, condición y estado del mercado (lo que la fuente no confirma se marca no disponible, sin inventar).",
+   "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/busca-precios-tcg.apk",
+   "actualizado": "2026-12-23"
   },
   {
    "id": "escudo",
