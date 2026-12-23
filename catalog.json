@@ -1,6 +1,6 @@
 {
  "store": "Formatos Originales Store",
- "versionCatalogo": 74,
+ "versionCatalogo": 75,
  "apps": [
   {
    "id": "formatos-store",
@@ -25,11 +25,11 @@
   {
    "id": "vanguard-pro",
    "nombre": "CF-Vanguard Pro",
-   "version": "0.81",
+   "version": "0.82",
    "categoria": "Juegos",
    "icono": "⚔️",
    "color": "#2563eb",
-   "descripcion": "Juego tipo Dear Days con Liael=Odium personal y rivales PC. v0.79: en el tablero el Energy Generator se ve con la imagen de su carta y encima cuántas energy llevas (⚡ x/10, botón ACTIVAR Energy-Blast 7 sobre la imagen); la order zone muestra solo la imagen de la última order colocada (set orders, Worlds de Regis, regress) y al tocarla ves todo lo que hay adentro. Decks de PC bloqueados se liberan por 10 wins para ver/copiar receta. Online por sala con código. v0.81: tandas 3-4, 10 decks PC nuevos (Gravidia, Greedon, Flagburg, Clarissa, Alestiel, Loronerol, Wilista, Bavsargra, Dragonic Overlord, Phantom Blaster), bloqueados a 10 wins, arte oficial.",
+   "descripcion": "Juego tipo Dear Days con Liael=Odium personal y rivales PC. v0.79: en el tablero el Energy Generator se ve con la imagen de su carta y encima cuántas energy llevas (⚡ x/10, botón ACTIVAR Energy-Blast 7 sobre la imagen); la order zone muestra solo la imagen de la última order colocada (set orders, Worlds de Regis, regress) y al tocarla ves todo lo que hay adentro. Decks de PC bloqueados se liberan por 10 wins para ver/copiar receta. Online por sala con código. v0.81: tandas 3-4, 10 decks PC nuevos (Gravidia, Greedon, Flagburg, Clarissa, Alestiel, Loronerol, Wilista, Bavsargra, Dragonic Overlord, Phantom Blaster), bloqueados a 10 wins, arte oficial. v0.82: la receta se ve como lámina Formatos Originales: arriba la ride line (G0-G3 + Energy Generator) y el main separado por Grado 3, 2, 1 y 0 con cartas grandes sin repetir y numerito ×N en la esquina superior de cada carta; triggers y órdenes van en su grado. Aplica en Ver receta de Decks de PC, al copiar y en Mis decks.",
    "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/vanguard-juego.apk",
    "actualizado": "2026-12-23"
   },
