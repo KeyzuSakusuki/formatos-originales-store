@@ -1,6 +1,6 @@
 {
   "store": "Formatos Originales Store",
-  "versionCatalogo": 96,
+  "versionCatalogo": 97,
   "apps": [
     {
       "id": "formatos-store",
@@ -25,11 +25,11 @@
     {
       "id": "vanguard-pro",
       "nombre": "CF-Vanguard Pro",
-      "version": "1.03",
+      "version": "1.04",
       "categoria": "Juegos",
       "icono": "⚔️",
       "color": "#2563eb",
-      "descripcion": "Juego tipo Dear Days con Liael=Odium personal y 194 decks de PC (185 bloqueados a 10 wins): overDress, will+Dress, DivineZ, colaboraciones e icon decks (Aichi/Ren/Shinemon/Kai/Chrono). v1.03: buscador del creador de decks en su forma final: fondo azul del menú principal, botón Buscar amarillo (busca solo al apretarlo, el teclado ya no se alienta), arquetipos frecuentes con Ver todos y fijar, filtros nación/grado/tipo en botones grandes, favoritas y recientes primero, tarjetas con imagen y + Agregar verde. Incluye botón atrás al menú y acceso de creador. Receta tipo lámina por grados, Energy Generator y order zone en tablero, online por sala.",
+      "descripcion": "Juego tipo Dear Days con Liael=Odium personal y 194 decks de PC (185 bloqueados a 10 wins): overDress, will+Dress, DivineZ, colaboraciones e icon decks (Aichi/Ren/Shinemon/Kai/Chrono). v1.04: la información del duelo ya no estorba abajo: va en barra azul delgada bajo las fases y el campo queda libre, con botones de acción y mano abajo. Incluye buscador del creador forma final (Buscar solo al apretarlo, arquetipos frecuentes con Ver todos, filtros, favoritas/recientes), botón atrás al menú y acceso de creador. Receta tipo lámina por grados, Energy Generator y order zone en tablero, online por sala.",
       "descarga": "https://github.com/KeyzuSakusuki/formatos-originales-store/releases/download/v1/vanguard-juego.apk",
       "actualizado": "2026-12-23"
     },
